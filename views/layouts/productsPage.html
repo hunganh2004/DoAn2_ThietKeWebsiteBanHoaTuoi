@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sản phẩm</title>
+    <!-- <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script> -->
+    <link rel="stylesheet" href="../../css/default.css">
+    <link rel="stylesheet" href="../../css/backToTop.css">
+    <link rel="stylesheet" href="../../css/breadcrum.css">
+    <link rel="stylesheet" href="../../css/card-product.css">
+    <link rel="stylesheet" href="../../css/pagination.css">
+    <style>
+        main {
+            background-color: pink;
+            padding-left: 7%;
+            padding-right: 7%;
+        }
+        .category-container {
+            display: flex;
+            width: 100%;
+            justify-content: space-around;
+        }
+        .category {
+            background-color: palevioletred;
+            padding: 1.5rem;
+            font-weight: bold;
+            width: 30%;
+            text-align: center;
+            border-radius: 10px;
+        }
+        .category:hover, .category.active {
+            background-color: rgb(69, 231, 104);
+        }
+        main>.title {
+            background-color: palevioletred;
+            padding: 1.5rem;
+            margin-top: 2rem;
+            text-align: center;
+            font-weight: bold;
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+        .product-container {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 1rem;
+            justify-content: center;
+            font-size: 1.75rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="header-placeholder"></div>
+    <div class="breadcrums">
+        <ul type="none">
+            <li><a href="./homePage.html">Trang chủ</a></li>
+            <li><a href="./productsPage.html">Sản phẩm</a></li>
+        </ul>
+    </div>
+    <main>
+        <div class="category-container">
+            <div class="category">BÓ HOA</div>
+            <div class="category">GIỎ HOA</div>
+            <div class="category">LẴNG HOA</div>
+        </div>
+        
+        <div class="title">TẤT CẢ SẢN PHẨM TRONG KHO</div>
+        <div class="product-container">
+            <div class="card-product">
+                <img src="https://picsum.photos/200/300" alt="">
+                <h5 class="masp">Mã sản phẩm</h5>
+                <h5 class = "tensp">Tên sản phẩm</h5>
+                <h5 class="loaisp">Loại sản phẩm</h5>
+                <h5 class="giaban">Giá bán</h5>
+                <button>MUA NGAY</button>
+            </div>
+        </div>
+        <div class="pagination-container">
+            <div class="prev"><</div>
+            <div class="pageNumber">0</div>
+            <div class="next">></div>
+        </div>
+    </main>
+    <div class="footer-placeholder"></div>
+    <button class="backToTop" title="Lên đầu trang">▲</button>
+    <script src="../../js/common.js"></script>
+    <script src="../../js/catalogs.js"></script>
+    <script src="../../js/backToTop.js"></script>
+    <script src="../../js/productsPage.js"></script>
+    <script src="../../js/cardProduct.js"></script>
+    <script src="../../js/loadHTML.js"></script>
+</body>
+</html>

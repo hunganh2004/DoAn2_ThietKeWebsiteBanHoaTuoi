@@ -1,0 +1,141 @@
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid;
+    margin-bottom: 5px;
+}
+.mang-xa-hoi {
+    display: flex;
+    width: 30%;
+    justify-content: space-evenly;
+}
+.mang-xa-hoi img {
+    width: 1.5rem;
+}
+
+.header-main {
+    display: flex;
+    border-bottom: 1px solid;
+}
+.logo {
+    display: flex;
+    width: 80%;
+    margin: auto;
+    /* border: 1px solid; */
+}
+.logo img {
+    width: 80%;
+    margin: auto;
+    /* border: 1px solid; */
+}
+.gio-hang,.tai-khoan {
+    width: 15%;
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    transition: transform 0.2s;
+}
+.gio-hang:hover, .tai-khoan:hover {
+    transform: scale(0.9);
+}
+.gio-hang>.img, .tai-khoan>.img {
+    width: 80%;
+    border: 1px solid;
+    border-radius: 50%;
+}
+.gio-hang img, .tai-khoan img {
+    width: 100%;
+    padding: 5px;
+    border-radius: 50%;
+}
+/* .caption {
+    font-size:xx-small;
+} */
+
+.menu-active {
+    color: green;
+    font-weight: bolder;
+    font-size:larger;
+    border-bottom: 1px solid black;
+    margin: 0.2rem;
+}
+.level1 {
+    display: none;
+    border-bottom: 1px solid black;
+    margin: 0.2rem;
+}
+.level2 {
+    display: none;
+    border-top: 1px solid black;
+    margin: 0.2rem;
+}
+.active {
+    display: block;
+}
+.header-foot {
+    text-align: center;
+}
+
+.mang-xa-hoi div {
+    cursor: pointer; /* Thay đổi con trỏ khi di chuột qua */
+    transition: transform 0.2s; /* Hiệu ứng chuyển động */
+}
+
+.mang-xa-hoi div:hover {
+    transform: scale(1.5); /* Phóng to khi hover */
+}
+
+@media (min-width: 768px) {
+    .menu-active {
+        display: none;
+    }
+    .header-foot {
+        display: flex;
+        justify-content: space-evenly;
+        border-bottom: 1px solid;
+        flex-wrap: wrap;
+    }
+    .level1 {
+        display: flex;
+        flex-direction: column;
+        border: none;
+        width: 25%;
+    }
+    .level1>.content {
+        width: 100%;
+    }
+    .level1> .content{
+        background-color: green;
+    }
+    .level1:active .level2 {
+        display: block;
+    }
+    .level2:active {
+        background-color: aqua;
+    }
+    .items {
+        display: flex;
+    }
+}
+@media (min-width: 1025px) {
+    .menu-active {
+        display: none;
+    }
+    .header-foot {
+        display: flex;
+        justify-content: space-evenly;
+        border-bottom: 1px solid;
+        flex-wrap: wrap;
+    }
+    .level1 {
+        display: block;
+        border: none;
+        width: 25%;
+    }
+    .level1:hover {
+        background-color: greenyellow;
+    }
+    .level1:active {
+        background-color: green;
+    }
+}

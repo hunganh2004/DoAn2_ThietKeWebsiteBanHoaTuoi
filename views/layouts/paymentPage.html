@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đơn hàng</title>
+    <!-- <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script> -->
+    <link rel="stylesheet" href="../../css/default.css">
+    <link rel="stylesheet" href="../../css/backToTop.css">
+    <link rel="stylesheet" href="../../css/breadcrum.css">
+    <style>
+        main {
+            display: flex;
+            padding-left: 7%;
+            padding-right: 7%;
+            background-color: pink;
+        }
+        .customer-information {
+            width: 60%;
+            border: 1px solid;
+            padding: 1rem;
+            margin: 1rem;
+        }
+        .key-value {
+            width: 80%;
+            margin: auto;
+            margin-top: 0.25rem;
+            margin-bottom: 0.25rem;
+            display: flex;
+            font-size: 1.47rem;
+        }
+        .key-value>label {
+            width: 25%;
+        }
+        .key-value>input {
+            width: 70%;
+            padding-left: 1.5rem;
+            font-size: 1.5rem;
+        }
+        .key-value>textarea {
+            width: 100%;
+            padding-left: 1.5rem;
+            font-size: 1.5rem;
+        }
+        .nguoi-mua .key-value:nth-last-child(1) {
+            width: unset;
+            margin-left: 10%;
+        }
+        .nguoi-mua .key-value:nth-last-child(1) label {
+            width: unset;
+            margin-left: 1.75rem;
+        }
+        .nguoi-mua .key-value:nth-last-child(1) input{
+            width: unset;
+        }
+        .nguoi-nhan .key-value:nth-child(2) {
+            width: unset;
+            margin-left: 10%;
+        }
+        .nguoi-nhan .key-value:nth-child(2) label{
+            width: unset;
+            margin-left: 1.75rem;
+        }
+        .nguoi-nhan .key-value:nth-child(2) input{
+            width: unset;
+        }
+        .customer-information .title {
+            background-color: palevioletred;
+            padding: 1rem;
+            font-weight: bold;
+            font-size: 1.5rem;
+        }
+        .btnDatHang {
+            background-color: palevioletred;
+            width: 20%;
+            margin: auto;
+            margin-top: 1rem;
+            text-align: center;
+            padding: 1rem;
+            border-radius: 10px;
+            font-weight: bold;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+        .btnDatHang:hover {
+            background-color: rgb(69, 231, 104);
+        }
+        .cart-item {
+            display:  flex;
+            flex-direction: row;
+            padding: 0.5rem;
+            border-bottom: 1px solid;
+        }
+        .cart-item>img {
+            width: 20%;
+        }
+        .cart-item>.infor {
+            padding-left: 2rem;
+            width: 100%;
+        }
+        .infor>.tensp {
+            margin-bottom: 1rem;
+        }
+        .order-container {
+            border: 1px solid black;
+            width: 30%;
+            padding: 1rem;
+            margin: 1rem;
+        }
+        .list-product ul li:nth-child(1){
+            font-weight: bold;
+        }
+        .list-product ul li ,.vat, .sum{
+            display: flex;
+            justify-content: space-between;
+        }
+        .vat, .sum {
+            border-top: 1px solid black;
+        }
+        .sum {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="header-placeholder"></div>
+    <div class="breadcrums">
+        <ul type="none">
+            <li><a href="./homePage.html">Trang chủ</a></li>
+            <li><a href="./paymentPage.html">Đơn hàng</a></li>
+        </ul>
+    </div>
+    <main>
+        <div class="customer-information">
+            <div class="nguoi-mua">
+                <div class="title">THÔNG TIN NGƯỜI MUA</div>
+                <div class="key-value">
+                    <label for="fullNam1">Họ và tên</label>
+                    <input id="fullName1" type="text">
+                </div>
+                <div class="key-value">
+                    <label for="phoneNumber1">Số điện thoại</label>
+                    <input id="phoneNumber1" type="text">
+                </div>
+                <div class="key-value">
+                    <label for="email1">Email của bạn</label>
+                    <input id="email1" type="text">
+                </div>
+                <div class="key-value">
+                    <label for="address1">Địa chỉ</label>
+                    <input id="address1" type="text">
+                </div>
+                <div class="key-value">
+                    <input id="hideSender" type="checkbox">
+                    <label for="hideSender">Ẩn người gửi</label>
+                </div>
+            </div>
+            <div class="nguoi-nhan">
+                <div class="title">THÔNG TIN NGƯỜI NHẬN</div>
+                <div class="key-value">
+                    <input id="forMe" type="checkbox">
+                    <label for="forMe">Tôi là người nhận</label>
+                </div>
+                <div class="key-value">
+                    <label for="fullNam2">Họ và tên</label>
+                    <input id="fullName2" type="text">
+                </div>
+                <div class="key-value">
+                    <label for="phoneNumber2">Số điện thoại</label>
+                    <input id="phoneNumber2" type="text">
+                </div>
+                <div class="key-value">
+                    <label for="email2">Email người nhận</label>
+                    <input id="email2" type="text">
+                </div>
+                <div class="key-value">
+                    <label for="address2">Địa chỉ</label>
+                    <input id="address2" type="text">
+                </div>
+            </div>
+            <div class="loi-nhan">
+                <div class="title">LỜI NHẮN</div>
+                <div class="key-value">
+                    <label for="message">Lời nhắn</label>
+                    <textarea name="message" id="message" rows="4" cols="50" placeholder="Nhập lời nhắn ...">Chúc bạn vui vẻ mỗi ngày !</textarea>
+                </div>
+            </div>
+            <div class="btnDatHang"><p>ĐẶT HÀNG</p></div>
+        </div>
+        <div class="order-container">
+            <div class="cart-container">
+                <div class="cart-item">
+                    <img src="../../images/products/15146_rainbow-love.jpg" alt="">
+                    <div class="infor">
+                        <div class="tensp">Tên sp</div>
+                        <div class="soluong-giabn">1 x 1000</div>
+                    </div>
+                </div>
+            </div>
+            <div class="list-product">
+                <ul type="none">
+                    <li>Danh sách sản phẩm:</li>
+                    <!-- <li><div class="key">Sản phẩm 1</div><div class="value">10000</div></li> -->
+                </ul>
+            </div>
+            <div class="vat">
+                <div class="key">Hóa đơn VAT:</div>
+                <div class="value">192222</div>
+            </div>
+            <div class="sum">
+                <div class="key">Tổng cộng:</div>
+                <div class="value">74729549</div>
+            </div>
+        </div>
+    </main>
+    <div class="footer-placeholder"></div>
+    <button class="backToTop" title="Lên đầu trang">▲</button>
+    <script src="../../js/common.js"></script>
+    <script src="../../js/catalogs.js"></script>
+    <script src="../../js/paymentPage.js"></script>
+    <script src="../../js/backToTop.js"></script>
+    <script src="../../js/loadHTML.js"></script>
+</html>

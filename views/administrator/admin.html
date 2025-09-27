@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang quản trị</title>
+    <link rel="stylesheet" href="../../css/default.css">
+    <link rel="stylesheet" href="../../css/admin/dataTable.css">
+    <link rel="stylesheet" href="../../css/admin/formInput.css">
+    <link rel="stylesheet" href="../../css/admin/menu.css">
+    <link rel="stylesheet" href="../../css/admin/chart.css">
+
+</head>
+<style>
+    header {
+        width: 100%;
+        display: flex;
+        background-color: palevioletred;
+        font-weight: bold;
+        font-size: 2rem;
+        justify-content: start;
+        text-align: center;
+        height: 10vh;
+    }
+    article {
+        display: none;
+    }
+    .showMenu {
+        padding: 1rem;
+        padding-left: 2rem;
+        padding-right: 2rem;
+    }
+    .hello {
+        padding: 1rem;
+        width: 100%;
+    }
+    .homePage {
+        padding: 1rem;
+        width: 30%;
+    }
+    .showMenu:hover , .homePage:hover{
+        background-color: rgb(69, 231, 104);;
+    }
+    main {
+        display: flex;
+        width: 100%;
+    }
+
+    .workspace {
+        width: 100%;
+        border: 1px solid;
+    }
+    
+    .active {
+        display: block;
+    }
+
+    #home {
+        height: 800px;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+</style>
+<body>
+    <header>
+        <div class="showMenu"><p>☰</p></div>
+        <div class="homePage"><p>Trở lại trang web ➦</p></div>
+        <div class="hello">Xin chào quản trị viên</div>
+    </header>
+    <main>
+        <div class="menu active">
+            <ul type="none">
+                <li><p>Quản lý sản phẩm</p>
+                    <ul type="none">
+                        <li><p>Hiển thị sản phẩm</p></li>
+                        <li><p>Cập nhật sản phẩm</p></li>
+                    </ul>
+                </li>
+                <li><p>Quản lý đơn hàng</p>
+                    <ul type="none">
+                        <li><p>Hiển thị đơn hàng</p></li>
+                        <li><p>Cập nhật đơn hàng</p></li>
+                    </ul>
+                </li>
+                <li><p>Quản lý danh mục</p>
+                    <ul type="none">
+                        <li><p>Hiển thị danh mục</p></li>
+                        <li><p>Cập nhật danh mục</p></li>
+                    </ul>
+                </li>
+                <li><p>Thống kê</p></li>
+            </ul>
+        </div>
+        <div class="workspace">
+            <article id="home">
+                <h1>CHÀO MỪNG ĐẾN VỚI TRANG QUẢN TRỊ</h1>
+                <h1>TÁC GIẢ: NGUYỄN HÙNG ANH</h1>
+            </article>
+            <article id="ShowDatatbale">
+                <div class="top">
+                    <div class="btnAdd">Thêm mới</div>
+                    <div class="btnDelList">Xóa nhiều</div>
+                    <div class="findItem">
+                        <input type="text" id="find">
+                        <select name="" id="select-attribute">
+                            <option value="id">Mã sản phẩm</option>
+                            <option value="name">Tên sản phẩm</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="dataTable">
+                    <table border="1" id="tbl">
+                        <tr>
+                            <th class="cb"><input type="checkbox" name="" id=""></th>
+                            <th>ID</th>
+                            <th>Ảnh</th>
+                            <th>Tên</th>
+                            <th>Loại</th>
+                            <th>Giá bán</th>
+                            <th>Bao gồm</th>
+                            <th>Sửa</th>
+                            <th>Xóa</th>
+                        </tr>
+                        <!-- <tr>
+                            <td class="cb"><input type="checkbox" name="" id=""></td>
+                            <td>3</td>
+                            <td><img src="../../images/products/15548_tinh-khiet.jpg" alt=""></td>
+                            <td>Tinh khiết</td>
+                            <td>Bó hoa</td>
+                            <td>250.000</td>
+                            <td>"Hãy thể hiện tình cảm của bạn bằng cử chỉ nhỏ thôi cũng là quá đủ! Một bó hoa màu xanh nhẹ nhàng kết hợp với các hoa tone trắng đủ để giúp bạn gửi trọn thông điệp yêu thương cho người đặc biệt ngay hôm nay"</td>
+                            <td class="update">📝</td>
+                            <td class="del">🗑️</td>
+                        </tr>
+                        <tr>
+                            <td class="cb"><input type="checkbox" name="" id=""></td>
+                            <td>3</td>
+                            <td><img src="../../images/products/15548_tinh-khiet.jpg" alt=""></td>
+                            <td>Tinh khiết</td>
+                            <td>Bó hoa</td>
+                            <td>250.000</td>
+                            <td>"Hãy thể hiện tình cảm của bạn bằng cử chỉ nhỏ thôi cũng là quá đủ! Một bó hoa màu xanh nhẹ nhàng kết hợp với các hoa tone trắng đủ để giúp bạn gửi trọn thông điệp yêu thương cho người đặc biệt ngay hôm nay"</td>
+                            <td class="update">📝</td>
+                            <td class="del">🗑️</td>
+                        </tr> -->
+                    </table>
+                </div>
+                <div class="pagination">
+                    <div class="prev"><</div>
+                    <div class="pageNumber">0</div>
+                    <div class="next">></div>
+                </div>
+            </article>
+            <article id="updateDataTable">
+                <div class="buttons">
+                    <div class="btnBack">TRỞ LẠI</div>
+                    <div class="btnUpdate">THÊM</div>
+                </div>
+                <div class="information">
+                    <div class="title">THÔNG TIN ĐƠN HÀNG</div>
+                    <div class="key-value">
+                        <label for="id">Mã đơn hàng</label>
+                        <input type="text" id="id" disabled>
+                    </div>
+                    <div class="key-value">
+                        <label for="sender">Thông tin người gửi</label>
+                        <textarea id="sender" rows="4"></textarea>
+                    </div>
+                    <div class="key-value">
+                        <label for="receiver">Thông tin người nhận</label>
+                        <textarea id="receiver" rows="4"></textarea>
+                    </div>
+                    <div class="key-value">
+                        <label for="baogom">Chi tiết đơn hàng</label>
+                        <textarea name="baogom" id="baogom" rows="4"></textarea>
+                    </div>
+                    <div class="key-value">
+                        <label for="status">Trạng thái</label>
+                        <select name="" id="status">
+                            <option value="0">Chờ xác nhận</option>
+                            <option value="1">Đang giao hàng</option>
+                            <option value="2">Bị hủy bỏ</option>
+                        </select>
+                    </div>
+                    <div class="key-value">
+                        <label for="message">Lời nhắn</label>
+                        <input type="text" id="message">
+                    </div>
+                    <div class="key-value">
+                        <label for="vat">VAT</label>
+                        <input type="text" id="vat" value="8%" disabled>
+                    </div>
+                    <div class="key-value">
+                        <label for="total">Tổng tiền</label>
+                        <input type="text" id="total">
+                    </div>
+                    <div class="key-value">
+                        <label for="datetine">Ngày tạo hóa đơn</label>
+                        <input type="text" id="datetime" disabled>
+                    </div>
+                </div>
+            </article>
+            <article id="statistic">
+                <div class="left">
+                    <div class="controls">
+                        <div class="btnBillQuantity">Số đơn hàng</div>
+                        <div class="btnRevenue">Doanh thu</div>
+                        <div class="time">
+                            <label for="from">Từ</label>
+                            <input type="date" id="from">
+                            <!-- <label for="to">Đến</label>
+                            <input type="date" id="to"> -->
+                            <!-- <label for="by">Xem theo</label>
+                            <select name="by" id="by">
+                                <option value="day">Ngày</option>
+                                <option value="month">Tháng</option>
+                                <option value="year">Năm</option>
+                            </select> -->
+                        </div>
+
+                    </div>
+                    <div class="annotate">
+                        <div class="title">Chú thích</div>
+                        <div class="blue"><span></span><p>Đơn hàng chờ xác nhận</p></div>
+                        <div class="green"><span></span><p>Đơn hàng đã giao</p></div>
+                        <div class="red"><span></span><p>Đơn hàng bị hủy bỏ</p></div>
+                    </div>
+                </div>
+                <div class="right">
+                    <h1 class="title">Biểu đồ phân tích số đơn hàng</h1>
+                    <canvas id="chart"></canvas>
+                </div>
+            </article>
+        </div>
+
+    </main>
+    <script src="../../js/admin/showProducts.js"></script>
+    <script src="../../js/admin/showBills.js"></script>
+    <script src="../../js/admin/showCatalogs.js"></script>
+    <script src="../../js/admin/updateProduct.js"></script>
+    <script src="../../js/admin/updateBill.js"></script>
+    <script src="../../js/admin/updateCatalogs.js"></script>
+    <script src="../../js/admin/showStatistic.js"></script>
+    <script src="../../js/admin/loadHTML.js"></script>
+</body>
+</html>

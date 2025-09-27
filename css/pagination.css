@@ -1,0 +1,13 @@
+.pagination-container {
+    display: flex;
+    justify-content: center
+}
+.next, .prev , .pageNumber{
+    background-color: palevioletred;
+    padding: 1.5rem;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+.next:hover, .prev:hover {
+    background-color: rgb(69, 231, 104);
+}

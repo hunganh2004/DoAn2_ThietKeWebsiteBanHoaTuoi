@@ -1,0 +1,9 @@
+.show-product {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+}
+.title {
+    width: 80%;
+    text-align: center;
+}

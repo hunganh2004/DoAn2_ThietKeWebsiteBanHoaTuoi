@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang chủ</title>
+    <!-- <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script> -->
+    <link rel="stylesheet" href="../../css/default.css">
+    <link rel="stylesheet" href="../../css/slide-show.css">
+    <link rel="stylesheet" href="../../css/card-product.css">
+    <link rel="stylesheet" href="../../css/backToTop.css">
+    <style>
+        main>section {
+            background-color: pink;
+        }
+        main>section>.title {
+            background-color: palevioletred;
+            display: flex;
+            justify-content: space-between;
+            padding: 1.5rem;
+            font-size: 2rem;
+            margin-left: 7%;
+            margin-right: 7%;
+        }
+        main>section>.title>a {
+            text-decoration: none;
+            color: white;
+        }
+        main>section>.title>a:hover {
+            color: blue;
+        }
+        .show-product {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 1rem;
+            justify-content: center;
+            font-size: 1.75rem;
+            margin-left: 7%;
+            margin-right: 7%;
+        }
+        
+    </style>
+</head>
+<body>
+    
+    <div class="header-placeholder"></div> 
+    <div class="slide-show"> 
+        <img src="../../images/slides/slide1.jpg" alt="Phục vụ 24/24" class="slide">
+        <img src="../../images/slides/slide2.jpg" alt="63 tỉnh thành" class="slide">
+        <img src="../../images/slides/slide3.jpg" alt="Đồng hành" class="slide">
+        <div class="dots-container">
+            
+        </div>
+    </div>
+    <main>
+        <section> 
+            <div class="title"><h4>BÓ HOA</h4><a href="./productsPage.html">Xem thêm ></a></div>
+            <div class="show-product">
+                <div class="card-product">
+                    <img src="https://picsum.photos/200/300" alt="">
+                    <h5 class="masp">Mã sản phẩm</h5>
+                    <h5 class = "tensp">Tên sản phẩm</h5>
+                    <h5 class="loaisp">Loại sản phẩm</h5>
+                    <h5 class="giaban">Giá bán</h5>
+                    <button>MUA NGAY</button>
+                </div>
+            </div>
+        </section>
+        <section>
+            <div class="title"><h4>GIỎ HOA</h4><a href="./productsPage.html">Xem thêm ></a></div>
+            <div class="show-product">
+                <div class="card-product">
+                    <img src="" alt="">
+                    <h5 class="masp">Mã sản phẩm</h5>
+                    <h5 class = "tensp">Tên sản phẩm</h5>
+                    <h5 class="loaisp">Loại sản phẩm</h5>
+                    <h5 class="giaban">Giá bán</h5>
+                    <button>MUA NGAY</button>
+                </div>
+            </div>
+        </section>
+        <section>
+            <div class="title"><h4>LẴNG HOA</h4><a href="./productsPage.html">Xem thêm ></a></div>
+            <div class="show-product">
+                <div class="card-product">
+                    <img src="" alt="">
+                    <h5 class="masp">Mã sản phẩm</h5>
+                    <h5 class = "tensp">Tên sản phẩm</h5>
+                    <h5 class="loaisp">Loại sản phẩm</h5>
+                    <h5 class="giaban">Giá bán</h5>
+                    <button>MUA NGAY</button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <div class="footer-placeholder"></div> 
+    <button class="backToTop" title="Lên đầu trang">▲</button>
+    <script src="../../js/common.js"></script>
+    <script src="../../js/catalogs.js"></script>
+    <script src="../../js/slideShow.js"></script>
+    <script src="../../js/homePage.js"></script>
+    <script src="../../js/backToTop.js"></script>
+    <script src="../../js/cardProduct.js"></script>
+    <script src="../../js/loadHTML.js"></script>
+</body>
+</html>

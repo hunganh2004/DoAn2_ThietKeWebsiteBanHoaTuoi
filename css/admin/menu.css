@@ -1,0 +1,34 @@
+.menu {
+    background-color: pink;
+    width: 25%;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.5rem;
+    display: none;
+}
+.menu ul {
+    padding: 0;
+    margin: 0;
+}
+.menu ul li p{
+    border-bottom: 1px solid;
+}
+.menu ul li p{
+    padding: 1rem;
+}
+
+.menu ul li ul {
+    display: none;
+}
+
+.menu ul p:hover {
+    background-color: rgb(69, 231, 104);
+}
+
+/* .menu ul li:hover ul {
+    display: block;
+    font-weight: normal;
+} */
+
+
+

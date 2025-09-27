@@ -1,0 +1,53 @@
+
+.information {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.information>.title {
+    background-color: palevioletred;
+    padding: 1rem;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+.buttons {
+    display: flex;
+    justify-content: space-evenly;
+}
+.btnBack, .btnUpdate {
+    font-weight: bold;
+    background-color: palevioletred;
+    padding: 1rem;
+    margin: 1rem;
+    border-radius: 7px;
+    padding-left: 3rem;
+    padding-right: 3rem;
+}
+.btnBack:hover, .btnUpdate:hover {
+    background-color: rgb(69, 231, 104);;
+}
+.information .key-value {
+    width: 80%;
+    margin: auto;
+    margin-top: 0.25rem;
+    margin-bottom: 0.25rem;
+    display: flex;
+    font-size: 1.5rem;
+}
+.information .key-value>label {
+    width: 25%;
+}
+.information .key-value>input {
+    width: 70%;
+    padding-left: 1.5rem;
+    font-size: 1.5rem;
+}
+.information .key-value>select {
+    font-size: 1.5rem;
+}
+.information .key-value>textarea {
+    width: 70%;
+    padding-left: 1.5rem;
+    font-size: 1.5rem;
+}

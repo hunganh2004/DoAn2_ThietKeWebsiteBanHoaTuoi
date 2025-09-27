@@ -1,0 +1,75 @@
+[
+    {
+        "id":"1",
+        "name":"Trang chủ",
+        "url":"../layouts/homePage.html",
+        "level2":
+        [
+
+        ]
+    },
+    {
+        "id":"2",
+        "name":"Chủ đề",
+        "url":"../layouts/homePage.html",
+        "level2":
+        [
+            {
+                "name":"Hoa sinh nhật",
+                "url":"../layouts/productsPage.html"
+            },
+            {
+                "name":"Hoa chào mừng",
+                "url":"../layouts/productsPage.html"
+            },
+            {
+                "name":"Hoa khai trương",
+                "url":"../layouts/productsPage.html"
+            }
+        ]
+    },
+    {
+        "id":"3",
+        "name":"Loại sản phẩm",
+        "url":"../layouts/homePage.html",
+        "level2":
+        [
+            {
+                "name":"Bó hoa",
+                "url":"../layouts/productsPage.html"
+            },
+            {
+                "name":"Giỏ hoa",
+                "url":"../layouts/productsPage.html"
+            },
+            {
+                "name":"Lẵng hoa",
+                "url":"../layouts/productsPage.html"
+            }
+        ]
+    },
+    {
+        "id":"4",
+        "name":"Phụ kiện",
+        "url":"../layouts/homePage.html",
+        "level2":
+        [
+            {
+                "name":"Thiệp mừng",
+                "url":"../layouts/productsPage.html"
+            },
+            {
+                "name":"Trái cây",
+                "url":"../layouts/productsPage.html"
+            },
+            {
+                "name":"Gấu bông",
+                "url":"../layouts/productsPage.html"
+            },
+            {
+                "name":"Bánh kem",
+                "url":"../layouts/productsPage.html"
+            }
+        ]
+    }
+]

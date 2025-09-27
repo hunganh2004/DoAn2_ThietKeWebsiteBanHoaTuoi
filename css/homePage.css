@@ -1,0 +1,38 @@
+section {
+    display: flex;
+    flex-flow: row wrap;
+    border-bottom: 1px solid;
+    margin-bottom: 3rem;
+}
+.title {
+    width: 100%;
+    background-color: green;
+    text-align: center;
+    margin: auto;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding: 2rem;
+    border-radius: 7px;
+    color: white;
+    font-size: x-large;
+}
+.xem-them {
+    width: 90%;
+    margin: auto;
+    font-size: large;
+    flex-flow: row nowrap;
+    transition: transform 0.2s;
+    border: none;
+}
+.xem-them>.title {
+    width: 80%;
+}
+._ {
+    width: 10%;
+    border-bottom: 1px solid;
+    margin: auto;
+}
+.xem-them:hover {
+    transform: scale(0.9);
+}
+

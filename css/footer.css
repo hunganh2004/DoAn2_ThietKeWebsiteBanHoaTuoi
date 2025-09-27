@@ -1,0 +1,62 @@
+.footer-foot {
+    display: none;
+}
+.footer-top {
+    display: flex;
+    flex-direction: column;
+}
+.footer-top-title {
+    text-align: center;
+    margin-top: 2rem;
+    font-size: x-large;
+}
+.footer-top-content {
+    display: flex;
+    flex-direction: column;
+}
+.footer-top-content-item {
+    display: flex;
+    justify-content: center;
+    margin-top: 1rem;
+}
+.footer-top-content-item>.anh {
+    height: 4rem;
+    width: 4rem;
+    margin-right: 1rem;
+    margin-left: 1rem;
+}
+.footer-top-content-item>.anh img {
+    width: 100%;
+}
+.footer-top-content-item>.noi-dung {
+    width: 70%;
+    line-height: 4rem;
+    font-size:small;
+    border-left: 1px solid;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+.footer-main {
+    display: flex;
+    flex-direction: column;
+    padding-left: 2rem;
+    margin-top: 2rem;
+    background-color: green;
+    color: white;
+}
+.footer-main-item {
+    margin-top: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid white;
+}
+.footer-main-content::before {
+    content: '> ';
+    margin-right: 1rem;
+}
+.footer-main-title {
+    font-size: large;
+}
+.footer-main-content {
+    font-size: medium;
+}

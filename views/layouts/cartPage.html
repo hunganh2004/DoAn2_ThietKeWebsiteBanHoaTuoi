@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giỏ hàng</title>
+    <!-- <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script> -->
+    <link rel="stylesheet" href="../../css/default.css">
+    <link rel="stylesheet" href="../../css/backToTop.css">
+    <link rel="stylesheet" href="../../css/breadcrum.css">
+    <style>
+        main {
+            display: flex;
+            background-color: pink;
+            padding-left: 7%;
+            padding-right: 7%;
+        }
+        .cart-container {
+            width: 70%;
+            display: flex;
+            flex-direction: column;
+            border: 1px solid black;
+            margin: 1rem;
+            border-radius: 10px;
+        }
+        .cart-item {
+            border: 1px solid black;
+            margin: 1rem;
+            padding: 0.5rem;
+            border-radius: 7px;
+            display: flex;
+            flex-direction: row;
+        }
+        .cart-item>img {
+            width: 15%;
+            border-radius: 10px;
+        }
+        .cart-item>.infor {
+            width: 100%;
+            padding-left: 2rem;
+            position: relative;
+        }
+        .del {
+            position: absolute;
+            top: 0;
+            right: 0;
+            background-color: red;
+            color: white;
+            padding: 0.5rem;
+            padding-left: 1rem;
+            padding-right: 1rem;
+            border-radius: 7px;
+            cursor: pointer;
+        }
+        .del:hover {
+            background-color: rgb(69, 231, 104);
+        }
+        .infor>.tensp {
+            font-weight: bold;
+            font-size: 2rem;
+        }
+        .infor>.giaban {
+            font-size: 1.5rem;
+            margin-top: 0.5rem;
+            margin-bottom: 1.5rem;
+            color: red;
+        }
+        .infor>.id {
+            display: none;
+        }
+        .changeQuantity {
+            display: flex;
+        }
+        .changeQuantity> div {
+            background-color: palevioletred;
+            font-size: 2rem;
+            font-weight: bold;
+            padding: 0.5rem;
+        }
+        .tang,.giam {
+            cursor: pointer;
+        }
+        .tang:hover,.giam:hover {
+            background-color: rgb(69, 231, 104);
+        }
+
+
+        .order-container {
+            border: 1px solid black;
+            width: 30%;
+            padding: 1rem;
+            margin: 1rem;
+        }
+        .list-product ul li:nth-child(1){
+            font-weight: bold;
+        }
+        .list-product ul li ,.vat, .sum{
+            display: flex;
+            justify-content: space-between;
+        }
+        .btnOrder {
+            background-color: palevioletred;
+            width: 30%;
+            margin: auto;
+            text-align: center;
+            padding: 1rem;
+            border-radius: 10px;
+            font-weight: bold;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+        .btnOrder:hover {
+            background-color: rgb(69, 231, 104);
+        }
+        .vat, .sum {
+            border-top: 1px solid black;
+        }
+        .sum {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header-placeholder"></div>
+    <div class="breadcrums">
+        <ul type="none">
+            <li><a href="./homePage.html">Trang chủ</a></li>
+            <li><a href="./cartPage.html">Giỏ hàng</a></li>
+        </ul>
+    </div>
+    <main>
+        <div class="cart-container">
+            <div class="cart-item">
+                <img src="../../images/products/10680_thinking-of-you.jpg" alt="">
+                <div class="infor">
+                    <div class="id"></div>
+                    <div class="tensp">Tên sản phẩm</div>
+                    <div class="giaban">Giá ban</div>
+                    <div class="changeQuantity">
+                        <div class="giam">↓</div>
+                        <div class="quan">0</div>
+                        <div class="tang">↑</div>
+                    </div>
+                    <div class="del">X</div>
+                </div>
+            </div>
+        </div>
+        <div class="order-container">
+            <div class="list-product">
+                <ul type="none">
+                    <li>Danh sách sản phẩm:</li>
+                    <!-- <li><div class="key">Sản phẩm 1</div><div class="value">10000</div></li> -->
+                </ul>
+            </div>
+            <div class="vat">
+                <div class="key">Hóa đơn VAT:</div>
+                <div class="value">192222</div>
+            </div>
+            <div class="sum">
+                <div class="key">Tổng cộng:</div>
+                <div class="value">74729549</div>
+            </div>
+            <div class="btnOrder"><p>Đặt hàng</p></div>
+        </div>
+    </main>
+    <div class="footer-placeholder"></div>
+    <button class="backToTop" title="Lên đầu trang">▲</button>
+    <script src="../../js/common.js"></script>
+    <script src="../../js/catalogs.js"></script>
+    <script src="../../js/cartPage.js"></script>
+    <script src="../../js/backToTop.js"></script>
+    <script src="../../js/loadHTML.js"></script>
+</html>

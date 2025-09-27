@@ -1,0 +1,39 @@
+.breadcrums {
+    background-color: pink;
+    padding: 1rem;
+    width: 100%;
+    font-size: 1.5rem;
+    padding-left: 7%;
+    padding-right: 7%;
+}
+.breadcrums>ul {
+    padding: 0;
+    display: flex;
+}
+.breadcrums ul li {
+    padding: 0;
+    padding-left: 0.5rem;
+}
+.breadcrums ul li::before {
+    content: '/';
+    padding-right: 0.5rem;
+}
+.breadcrums ul li:nth-child(1)::before {
+    content: '';
+}
+.breadcrums ul li a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+.breadcrums ul li a:hover {
+    color: blue;
+}
+.breadcrums ul li:nth-last-child(1) a {
+    text-decoration: underline;
+    color: blue;
+}
+.breadcrums ul:before {
+    content: '🌐';
+}
+

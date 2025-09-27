@@ -1,0 +1,231 @@
+<style>
+    header {
+        background-color: pink;
+        padding-left: 7%;
+        padding-right: 7%;
+    }
+    .top {
+        display:  flex;
+        align-items: center;
+        justify-content: space-around;
+    }
+    .logo {
+        width: 25%;
+    }
+    .logo>img {
+        width: 100%;
+    }
+    .search {
+        width: 50%;
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .search>input {
+        border: none;
+        outline: none;
+        width: 85%;
+        padding: 10px;
+        font-size: 16px;
+        margin-left: 10px;
+        flex-grow: 1; /* Chiếm toàn bộ không gian còn lại */
+        border-radius: 20px;
+        transition: all 0.3s ease;
+        padding-left: 2rem;
+    }
+    .search>input:focus {
+        border: 1px solid palevioletred; /* Đổi màu viền khi focus */
+        box-shadow: 0 0 5px rgba(244, 67, 54, 0.5);
+    }
+    .search>input::placeholder {
+        color: #888;
+        font-style: italic;
+    }
+    .search>button {
+        background-color: palevioletred; /* Màu đỏ tươi */
+        border: none;
+        padding: 10px;
+        border-radius: 50%;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+    }
+    .search>button:hover {
+        background-color: rgb(69, 231, 104);
+    }
+
+    .search>h4, .search>.mxh {
+        width: 100%;
+        text-align: center;
+        margin-top: 0.5rem;
+    }
+    .search>.mxh {
+        display: flex;
+        justify-content: center;
+    }
+    .mxh>a {
+        padding: 0;
+        margin-left: 2rem;
+        margin-right: 2rem;
+        width: 2.5rem;
+        height: 2.5rem;
+    }
+    .mxh>a>img {
+        width: 100%;
+    }
+    header a {
+        display: block;
+        padding: 0.5rem;
+    }
+    .user {
+        width: 15%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .acc,.cart {
+        background-color: palevioletred;
+        width: 100%;
+        text-align: center;
+    }
+    .acc {
+        margin-bottom: 0.5rem;
+    }
+    .acc>a, .cart>a {
+        text-decoration: none;
+        color: black;
+        font-weight: bold;
+    }
+    .cart {
+        margin-top: 0.5rem;
+    }
+    .acc:hover {
+        background-color: rgb(69, 231, 104);
+    }
+    .cart:hover {
+        background-color: rgb(69, 231, 104);
+    }
+
+
+
+    header>.bottom ul{
+        display: flex;
+        flex-wrap: wrap;
+        margin: 0;
+        padding: 0;
+        justify-content: center;
+    }
+    header>.bottom>ul>li {
+        background-color: palevioletred;
+        position: relative;
+        max-width: 25%;
+        border-radius: 30px;
+    }
+    header>.bottom>ul>li ul {
+        display: none;
+        position: absolute;
+        left: 0;
+        top: 100%;
+        width: 100%;
+        background-color: pink;
+        padding: 0;
+        margin: 0;
+    }
+
+    header>.bottom>ul>li {
+        width: 100%;
+        text-align: center;
+        border: 1px solid pink;
+    }
+    header>.bottom a {
+        text-decoration: none;
+        color: black;
+        font-weight: bold;
+        padding: 1.5rem;
+    }
+    header>.bottom>ul>li:hover {
+        background-color: rgb(69, 231, 104);
+
+    }
+    header>.bottom>ul>li:hover ul {
+        display: block;
+        border-left: 1px solid palevioletred;
+        border-right: 1px solid palevioletred;
+        border-bottom: 1px solid palevioletred;
+        z-index: 10;
+    }
+    header>.bottom>ul>li:hover ul>li {
+        border-top: 1px solid palevioletred;
+    }
+    header>.bottom>ul>li ul>li:hover {
+        background-color: rgb(69, 231, 104);
+        width: 100%;
+        border-bottom: 1px solid palevioletred;
+    }
+    .cart {
+        position: relative;
+    }
+    .cart>a>p {
+        position: absolute;
+        top: 15%;
+        background-color: red;
+        height: 2rem;
+        width: 2rem;
+        border-radius: 50%;
+        line-height: 2rem;
+    }
+</style>
+<header>
+    <div class="top">
+        <div class="logo">
+            <img src="../../images/logo/logo_edit.png" alt="">
+        </div>
+        <div class="search"> 
+            <button>🔎</button>
+            <input type="search" placeholder="Tìm kiếm ...">
+            <h4>ĐẶT HOA THEO THIẾT KÊ RIÊNG, GỌI NGAY 0865713676</h4>
+            <div class="mxh">
+                <a href="https://www.facebook.com/profile.php?id=100044420982092&locale=vi_VN"><img src="../../images/mxh/fb.jfif" alt="d"></a>
+                <a href="https://zalo.me/0865713676"><img src="../../images/mxh/zl.png" alt="d"></a>
+                <a href="https://www.instagram.com/nguyenhunganh2004hy/"><img src="../../images/mxh/is.jfif" alt="d"></a>
+            </div>
+        </div>
+        <div class="user">
+            <div class="acc">
+                <a href="../layouts/loginPage.html">ADMIN</a>
+            </div>
+            <div class="cart">
+                <a href="../layouts/cartPage.html">GIỎ HÀNG <p id="quan">0</p></a>
+            </div>
+        </div>
+    </div>
+    <div class="bottom"> 
+        <ul type="none">
+            <li><a href="../layouts/homePage.html">TRANG CHỦ</a></li>
+            <li><a href="">CHỦ ĐỀ</a>
+                <ul type="none">
+                    <li><a href="">Hoa sinh nhật</a></li>
+                    <li><a href="">Hoa khai trương</a></li>
+                    <li><a href="">Hoa chúc mừng</a></li>
+                    <li><a href="">Hoa chia buồn</a></li>
+                </ul>
+            </li>
+            <li><a href="">LOẠI SẢN PHẨM</a>
+                <ul type="none">
+                    <li><a href="">Bó hoa</a></li>
+                    <li><a href="">Giỏ hoa</a></li>
+                    <li><a href="">Lẵng hoa</a></li>
+                </ul>
+            </li>
+            <li><a href="">PHỤ KIỆN</a>
+                <ul type="none">
+                    <li><a href="">Thiệp mừng</a></li>
+                    <li><a href="">Trái cây</a></li>
+                    <li><a href="">Gấu bông</a></li>
+                    <li><a href="">Bánh kem</a></li>
+                </ul>
+            </li>
+            <!-- <li><a href="">kljsfvksj</a></li>
+            <li><a href="">kljsfvksj</a></li>
+            <li><a href="">kljsfvksj</a></li> -->
+        </ul>
+    </div>
+</header>

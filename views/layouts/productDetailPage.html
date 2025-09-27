@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chi tiết sản phẩm</title>
+    <!-- <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script> -->
+    <link rel="stylesheet" href="../../css/default.css">
+    <link rel="stylesheet" href="../../css/backToTop.css">
+    <link rel="stylesheet" href="../../css/breadcrum.css">
+    <link rel="stylesheet" href="../../css/card-product.css">
+    <style>
+        main {
+            display: flex;
+            flex-wrap: wrap;
+            padding-left: 7%;
+            padding-right: 7%;
+            background-color: pink;
+        }
+        .left {
+            width: 40%;
+            display: flex;
+            justify-content: space-evenly;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+        .right {
+            width: 50%;
+        }
+        #anhsp {
+            width: 70%;
+            margin: auto;
+            margin-top: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 20px;
+        }
+        .addToCart {
+            background-color: palevioletred;
+        }
+        .buyNow {
+            background-color: palevioletred;
+        }
+        .addToCart, .buyNow {
+            padding: 1.5rem;
+            border-radius: 10px;
+            font-weight: bold;
+            margin: auto;
+            cursor: pointer;
+        }
+        .addToCart:hover, .buyNow:hover {
+            background-color: rgb(69, 231, 104);
+        }
+
+        .right {
+            font-size: 1.5rem;
+        }
+        .right>.tensp {
+            font-weight: bold;
+            color: red;
+            font-size: 2rem;
+            margin-top: 1rem;
+            margin-bottom: 1rem;
+        }
+        .right>.giaban {
+            color: red;
+            font-weight: bold;
+            margin-bottom: 1rem;
+            font-size: 2rem;
+        }
+        .vat {
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+        .des {
+            margin-bottom: 1rem;
+        }
+        .include {
+            margin-bottom: 1rem;
+        }
+        .include li:nth-child(1) {
+            font-weight: bold;
+        }
+        .include li::before {
+            content: '-';
+            padding-right: 0.5rem;
+        }
+        .include li:nth-child(1)::before {
+            content: '';
+        }
+        .note {
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+        .note li:nth-child(1) {
+            font-size: 2rem;
+        }
+        .note li::before {
+            content: '-';
+            margin: 0.5rem;
+        }
+        .note li:nth-child(1)::before {
+            content: '';
+        }
+        .special-offers {
+            color: blue;
+            font-weight: bold;
+        }
+        /* .special-offers ul {
+            list-style:decimal;
+        } */
+        .special-offers li::before {
+            content: '-';
+            padding: 0.5rem;
+        }
+        .special-offers li:nth-child(1)::before {
+            content: '';
+        }
+
+
+        .other-products {
+            width: 100%;
+            margin-top: 2rem;
+            background-color: pink;
+        }
+        .other-products>.title {
+            background-color: palevioletred;
+            padding: 1rem;
+            font-weight: bold;
+            font-size: 2rem;
+            padding-left: 2rem;
+        }
+
+        .other-products>.product-container {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 1rem;
+            justify-content: center;
+            font-size: 1.75rem;
+        }
+
+        .other-products>.more {
+            width: 20%;
+            background-color: palevioletred;
+            margin: auto;
+            text-align: center;
+            font-weight: bold;
+            font-size: 1.5rem;
+            margin-top: 1rem;
+            margin-bottom: 1rem;
+            border-radius: 7px;
+            padding: 0.5rem;
+            cursor: pointer;
+        }
+        .other-products>.more:hover {
+            background-color: rgb(69, 231, 104);
+        }
+    </style>
+</head>
+<body>
+    <div class="header-placeholder"></div>
+    <div class="breadcrums">
+        <ul type="none">
+            <li><a href="./homePage.html">Trang chủ</a></li>
+            <li><a href="./productsPage.html">Sản phẩm</a></li>
+            <li><a href="./productDetailPage.html">Giỏ hàng</a></li>
+        </ul>
+    </div>
+    <main>
+        <div class="left">
+            <img src="" alt="" id="anhsp">
+            <div class="addToCart">THÊM VÀO GIỎ HÀNG</div>
+            <div class="buyNow">MUA NGAY</div>
+        </div>
+        <div class="right">
+            <div class="tensp">Tên sản phẩm</div>
+            <div class="giaban">Giá bán</div>
+            <div class="vat">Giá đã bao gồm 8% VAT - Sản phẩm hỗ trợ giao miễn phí khu vực gần</div>
+            <div class="des">description</div>
+            <div class="include">
+                <ul type="none">
+                    <li>Sản phẩm bao gồm:</li>
+                </ul>
+            </div>
+            <div class="note">
+                <ul type="none">
+                    <li>Lưu ý:</li>
+                    <li>Sản phẩm thực nhận có thể khác với hình đại diện trên website (đặc điểm thủ công và tính chất tự nhiên của hàng nông nghiệp)</li>
+                    <li>Sản phẩm bạn đang chọn là sản phẩm được thiết kế đặc biệt!</li>
+                </ul>
+            </div>
+            <div class="special-offers">
+                <ul type="none">
+                    <li>ƯU ĐÃI ĐẶC BIỆT:</li>
+                    <li>Tặng banner hoặc thiệp (trị giá 20.000đ - 50.000đ) miễn phí</li>
+                    <li>Miễn phí giao khu vực nội thành </li>
+                    <li>Giao gấp trong vòng 2 giờ</li>
+                    <li>Cam kết 100% hoàn lại tiền nếu Bạn không hài lòng</li>
+                    <li>Cam kết hoa tươi trên 3 ngày</li>
+                </ul>
+            </div>
+        </div>
+        <div class="other-products">
+            <div class="title">Những mẫu hoa tươi cùng loại khác</div>
+            <div class="product-container">
+                
+            </div>
+            <div class="more"><p>Xem thêm</p></div>
+        </div>
+    </main>
+    <div class="footer-placeholder"></div>
+    <button class="backToTop" title="Lên đầu trang">▲</button>
+    <script src="../../js/common.js"></script>
+    <script src="../../js/catalogs.js"></script>
+    <script src="../../js/backToTop.js"></script>
+    <script src="../../js/cardProduct.js"></script>
+    <script src="../../js/productDetail.js"></script>
+    <script src="../../js/loadHTML.js"></script>
+</body>
+</html>

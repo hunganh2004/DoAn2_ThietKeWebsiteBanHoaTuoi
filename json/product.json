@@ -1,0 +1,804 @@
+{
+    "products": [
+        {
+            "id": "1",
+            "tensp": "Gold love",
+            "loaisp": "bó hoa",
+            "giaban": "400.000",
+            "anhsp": "../../images/products/15550_gold-love.jpg",
+            "mota":"",
+            "baogom": [
+                {
+                    "Hoa baby": "1",
+                    "Hông vàng chùa": "15"
+                }
+            ]
+        },
+        {
+            "id":"2",
+            "tensp": "Tinh khiết",
+            "loaisp": "bó hoa",
+            "giaban": "250.000",
+            "anhsp": "../../images/products/15548_tinh-khiet.jpg",
+            "mota":"",
+            "baogom": [
+                {
+                    "Hồng trắng cồ":"10"
+                }
+            ]
+        },
+        {
+            "id":"3",
+            "tensp": "Thinking of you",
+            "loaisp": "bó hoa",
+            "giaban": "500.000",
+            "anhsp": "../../images/products/10680_thinking-of-you.jpg",
+            "mota":"Hãy thể hiện tình cảm của bạn bằng cử chỉ nhỏ thôi cũng là quá đủ! Một bó hoa màu xanh nhẹ nhàng kết hợp với các hoa tone trắng đủ để giúp bạn gửi trọn thông điệp yêu thương cho người đặc biệt ngay hôm nay",
+            "baogom": [
+                {
+                    "Cúc Tana":"3",
+                    "Cát tường trắng":"2",
+                    "Cát tường xanh":"2",
+                    "Cúc calimero trắng":"3",
+                    "Cúc lưới trắng":"5",
+                    "Hồng trắng cố": "5"
+                }
+            ]
+        },
+        {
+            "id":"4",
+            "tensp": "Beautiful day",
+            "loaisp": "bó hoa",
+            "giaban": "700.000",
+            "anhsp": "../../images/products/13249_beautiful-day.jpg",
+            "mota":"Bó hoa \"Beautiful Day\" này là một lời nhắc nhở rằng: \"mỗi ngày chúng ta có thể tạo ra sắc màu và niềm vui cho bản thân và những người xung quanh\". Với mỗi bông hoa đại diện cho một khởi đầu mới, mỗi sắc thái rực rỡ nhắc nhở chúng ta rằng cuộc sống luôn đầy ắp những khả năng và cơ hội để yêu thương, chia sẻ và tận hưởng. Dù bạn đang trải qua thời điểm nào, hãy nhìn vào bó hoa này và nhớ rằng mỗi ngày đều có thể trở thành một ngày tuyệt vời. Tận hưởng cuộc sống, lan tỏa yêu thương và luôn giữ cho tâm hồn mình tươi mới và đầy sức sống như những bông hoa tươi thắm trong \"Beautiful Day\".",
+            "baogom": [
+                {
+                    "Baby nhuộm hồng nhạt NK":"1",
+                    "Cẩm chướng đơn hồng dâu":"10",
+                    "Hồng da cồ":"10",
+                    "Hồng Xanh Lưu Ly":"10"
+                }
+            ]
+        },
+        {
+            "id":"5",
+            "tensp": "Nồng nàn yêu thương",
+            "loaisp": "bó hoa",
+            "giaban": "650.000",
+            "anhsp": "../../images/products/15367_nong-nan-yeu-thuong.jpg",
+            "mota":"Bó hoa là sự kết hợp hoàn hảo giữa sự quyến rũ của hoa hồng đỏ và sự tinh tế của hoa lan phượng vĩ. Đây là lựa chọn lý tưởng để bày tỏ tình cảm nồng nàn, phù hợp để tặng cho người yêu trong những dịp đặc biệt như kỷ niệm ngày yêu nhau hoặc ngày Valentine. Mỗi bông hồng không chỉ là biểu tượng của tình yêu sâu sắc mà còn là lời cam kết bền vững, gửi gắm trọn vẹn yêu thương và sự trân trọng đến người nhận.",
+            "baogom": [
+                {
+                    "Lan Ren Red":"10",
+                    "Red Elegance":"12"
+                }
+            ]
+        },
+        {
+            "id":"6",
+            "tensp": "Rainbow love",
+            "loaisp": "bó hoa",
+            "giaban": "350.000",
+            "anhsp": "../../images/products/15146_rainbow-love.jpg",
+            "mota":"Bó hoa hồng xanh dương không chỉ mang đến vẻ đẹp độc đáo mà còn là biểu tượng của sự bình yên và hòa nhập. Mỗi bông hoa tượng trưng cho những khả năng và bước ngoặt mới mẻ trong cuộc sống, nhắc nhở chúng ta rằng thế giới xung quanh luôn đầy ắp điều kỳ diệu để khám phá. Hãy để sự tinh tế và màu sắc độc đáo của bó hoa này truyền cảm hứng cho bạn mỗi ngày, giúp bạn nhìn thế giới bằng con mắt mới mẻ và tràn đầy hy vọn",
+            "baogom": [
+                {
+                    "Cát tường trắng":"2",
+                    "Cúc mai xanh":"3",
+                    "Hồng trắng cồ":"5",
+                    "Mõm sói trắng":"5"
+                }
+            ]
+        },
+        {
+            "id":"7",
+            "tensp": "Bình yên bên em",
+            "loaisp": "bó hoa",
+            "giaban": "400.000",
+            "anhsp": "../../images/products/15337_binh-yen-ben-em.jpg",
+            "mota":"Bó hoa \"Bình Yên Bên Em\" với sự kết hợp của hoa hồng và cúc đồng tiền trong gam màu hồng nhạt và trắng tinh khôi, mang đến cảm giác dịu dàng và an lành. Hãy để bó hoa này truyền tải thông điệp: \"Bình yên là khi có em bên cạnh.\" Đây là món quà hoàn hảo để thể hiện sự quan tâm và tình cảm chân thành, mang lại niềm vui và sự bình yên cho người đặc biệt trong cuộc sống của bạn.",
+            "baogom": [
+                {
+                    "Cát tường trắng":"2",
+                    "Hồng da":"7",
+                    "Đồng tiền tua hồng nhạt":"5"
+                }
+            ]
+        },
+        {
+            "id":"8",
+            "tensp": "Always with you",
+            "loaisp": "bó hoa",
+            "giaban": "300.000",
+            "anhsp": "../../images/products/15233_always-with-you.jpg",
+            "mota":"Với màu sắc tuy có phần trầm buồn nhưng hoa hồng manta màu tím khói lại chứa đựng sự bí ẩn, càng ngắm nhìn lâu lại càng thấy sự cuốn hút một cách kì lạ. Màu tím khói còn mang một vẻ đẹp lãng mạn, thể hiện sự sâu sắc, tượng trưng cho những điều kỳ diệu và không dễ dàng đoán trước. Hương thơm dịu nhẹ của hoa làm dịu lòng người, mở ra không gian của sự nhẹ nhàng và thư thái, phù hợp với những tâm hồn tìm kiếm sự khác biệt.",
+            "baogom": [
+                {
+                    "Hồng Manta":"15"
+                }
+            ]
+        },
+        {
+            "id":"9",
+            "tensp": "Dành trọn yêu thương",
+            "loaisp": "bó hoa",
+            "giaban": "550.000",
+            "anhsp": "../../images/products/15315_danh-tron-yeu-thuong.jpg",
+            "mota":"Bó hoa với tông màu hồng ngọt ngào, lãng mạn phù hợp để tặng trong ngày sinh nhật, Ngày lễ tình nhân, Ngày của Mẹ hoặc một kỷ niệm quan trọng nào đó. Mẫu hoa này không chỉ đẹp mắt mà còn thể hiện sự quan tâm và tình cảm, làm cho mỗi dịp trở nên đặc biệt và ấm áp hơn.",
+            "baogom": [
+                {
+                    "Cát tường hồng viền":"2",
+                    "Cúc mẫu đơn hồng đậm":"3",
+                    "Hoa baby":"1 (xịt hồng)",
+                    "Hồng shimmer DL":"8"
+                }
+            ]
+        },
+        {
+            "id":"10",
+            "tensp": "Tình như Capuchino",
+            "loaisp": "bó hoa",
+            "giaban": "300.000",
+            "anhsp": "../../images/products/15232_tinh-nhu-capuchino.jpg",
+            "mota":"Bó hoa hồng Capuchino, với sắc hồng nhạt ánh nâu quyến rũ, thể hiện sự sang trọng không cần phô trương. Sự kết hợp của màu sắc ấm cúng và dịu dàng như một ly cappuccino buổi sáng phảng phất hương thơm và ngọt ngào. Bao bọc trong giấy gói màu kem và ruy băng nâu, những bông hoa tôn lên được vẻ đẹp vô cùng thanh lịch. \"Tình như Capuchino\" là món quà hoàn hảo để tặng trong những sự kiện đặc biệt, hoặc khi bạn muốn bày tỏ tình cảm chân thành và sự trân trọng sâu sắc.",
+            "baogom": [
+                {
+                    "Hồng capuchino":"15"
+                }
+            ]
+        },
+        {
+            "id":"11",
+            "tensp": "Cutie bear and rose 15",
+            "loaisp": "giỏ hoa",
+            "giaban": "950.000",
+            "anhsp": "../../images/products/15368_cutie-bear-and-rose.jpg",
+            "mota":"Giỏ hoa này, kết hợp hoàn hảo giữa vẻ mềm mại của hoa tươi và sự ngộ nghĩnh, đáng yêu của chú gấu bông trắng. Đây là món quà lý tưởng để bày tỏ sự quan tâm và yêu thương, phù hợp cho những dịp kỷ niệm tình yêu, tình bạn, hoặc cảm ơn chân thành. Sự hiện diện của chú gấu bông giữa những bông hoa thêm một nét ấm cúng và quen thuộc, khiến nó trở thành một món quà đáng nhớ và được yêu quý. Hoàn hảo để truyền tải những cảm xúc sâu sắc, bố cục độc đáo này chắc chắn sẽ làm say đắm người nhận, mang lại nụ cười và ấn tượng lâu dài.",
+            "baogom": [
+                {
+                    "Cúc Tana":"1",
+                    "Baby teddy trắng":"1",
+                    "Cát tường trắng":"4",
+                    "Cúc calimero trắng":"5",
+                    "Hồng capuchino":"7",
+                    "Hồng đỏ Ecuador DL":"5"
+                }
+            ]
+        },
+        {
+            "id":"11",
+            "tensp": "Blink 2",
+            "loaisp": "bó hoa",
+            "giaban": "350.000",
+            "anhsp": "../../images/products/15549_blink.jpg",
+            "mota":"",
+            "baogom": [
+                {
+                    "Cúc Tana":"2",
+                    "Hồng Hermosa":"12"
+                }
+            ]
+        },
+        {
+            "id":"12",
+            "tensp": "My chance",
+            "loaisp": "bó hoa",
+            "giaban": "350.000",
+            "anhsp": "../../images/products/13381_my-chance.jpg",
+            "mota":"",
+            "baogom": [
+                {
+                    "Hoa thạch thảo trắng":"2",
+                    "Hồng da":"10"
+                }
+            ]
+        },
+        {
+            "id":"13",
+            "tensp": "Everyday with you",
+            "loaisp": "bó hoa",
+            "giaban": "200.000",
+            "anhsp": "../../images/products/13111_everyday-with-you.jpg",
+            "mota":"",
+            "baogom": [
+                {
+                    "Hoa baby":"1",
+                    "Hồng hồng trắng cồ":"3"
+                }
+            ]
+        },
+        {
+            "id":"14",
+            "tensp": "Purple Love",
+            "loaisp": "bó hoa",
+            "giaban": "1.800.000",
+            "anhsp": "../../images/products/5384_purple-love.jpg",
+            "mota":"Hoa hồng tím là một trong loài hoa khá đặc biệt và hiếm thấy do đó ý nghĩa của nó cũng rất đặc biệt. Là bó hoa tình yêu tuyệt vời để bạn thể hiện tình cảm của mình trong những dịp đặc biệt, sẽ là món quà độc đáo và sang trọng trong tình yêu khi bạn muốn thể hiện tình cảm đặc biệt của mình dành cho người mà bạn yêu mến. Màu tím là màu của sự quyến rũ của tình yêu say mê",
+            "baogom": [
+                {
+                    "Hoa Sao tím":"5",
+                    "Hồng tím cà":"100"
+                }
+            ]
+        },
+        {
+            "id":"15",
+            "tensp": "Hương đồng nội",
+            "loaisp": "bó hoa",
+            "giaban": "1.500.000",
+            "anhsp": "../../images/products/15364_huong-dong-noi.jpg",
+            "mota":"Với vẻ đẹp tinh khiết của hoa baby trắng tựa như những giọt sương mai, bó hoa baby này là lời nhắc nhở về sự mới mẻ và khởi đầu trong sáng. Tặng bó hoa này để thể hiện sự quan tâm sâu sắc, mong muốn mang lại niềm vui và sự an lành dành cho người nhận. Đây không chỉ là món quà tinh tế mà còn là biểu tượng của sự mong đợi và hy vọng, làm dịu đi những lo toan và nhộn nhịp của cuộc sống thường ngày.",
+            "baogom": [
+                {
+                    "Hoa baby":"15"
+                }
+            ]
+        },
+        {
+            "id":"16",
+            "tensp": "Cơn gió lạ",
+            "loaisp": "bó hoa",
+            "giaban": "1.000.000",
+            "anhsp": "../../images/products/12525_con-gio-la.jpg",
+            "mota":"Hoa hồng vàng không chỉ tượng trưng cho một tình yêu kiêu sa đầy rực rỡ, mà nó còn là loài hoa của tình bạn, thể hiện sự quan tâm và tiến triển trong mối quan hệ, chẳng hạn như: \"anh quan tâm đến em\" hoặc \"hãy nhớ đến anh\". Tặng một bó hồng vàng có thể là mừng ngày khởi đầu, và cả mừng ngày trở về. Không chỉ vậy, hoa hồng vàng cũng là loài hoa lý tưởng để dành tặng mẹ và bà, bởi lẽ nó còn có ý nghĩa của sự biết ơn và tôn kính.",
+            "baogom": [
+                {
+                    "Cúc calimero xanh":"5",
+                    "Green bell":"3",
+                    "Hoa thiên điểu":"5",
+                    "Hồng vàng chùa":"15",
+                    "Lan vũ nữ":"5",
+                    "Lys trắng đơn":"3"
+                }
+            ]
+        },
+        {
+            "id":"17",
+            "tensp": "Always will",
+            "loaisp": "bó hoa",
+            "giaban": "1.000.000",
+            "anhsp": "../../images/products/15346_always-will.jpg",
+            "mota":"Bó hoa \"Always will\" không chỉ là biểu tượng của tình yêu mãnh liệt và sự lãng mạn, mà còn là lời cam kết bền vững theo thời gian. Mỗi bông hồng đỏ rực rỡ như lời nhắc nhở về sự đam mê và lòng trung thành không đổi. Tặng bó hoa này để thể hiện tình yêu vĩnh cửu và sự quan tâm sâu sắc của bạn đối với người nhận, giúp họ cảm nhận được tình yêu ấm áp và bất diệt bạn dành cho họ.",
+            "baogom": [
+                {
+                    "Cúc Tana":"3",
+                    "Hồng red naomi":"30"
+                }
+            ]
+        },
+        {
+            "id":"18",
+            "tensp": "Baby's breath",
+            "loaisp": "bó hoa",
+            "giaban": "1.500.000",
+            "anhsp": "../../images/products/1961_babys-breath.jpg",
+            "mota":"\"Baby's breath\" hay còn được gọi là hoa Bi, thể hiện tình yêu trong sáng, tinh khiết. Những đóa hoa nhỏ xinh và mong manh tựa sương mai ý muốn thay cho lời nhắn: \"Em cần được anh che chở và bao bọc.\"",
+            "baogom": [
+                {
+                    "Hoa baby":"15",
+                    "Đinh lăng ":"10"
+                }
+            ]
+        },
+        {
+            "id":"19",
+            "tensp": "Sóng xanh",
+            "loaisp": "bó hoa",
+            "giaban": "800.000",
+            "anhsp": "../../images/products/15056_song-xanh.jpg",
+            "mota":"Sắc xanh trong bó hoa là hình ảnh của sự hy vọng và sự phát triển không ngừng nghỉ, còn gam màu trắng mang lại cảm giác bình yên, nguyên sơ. Bó hoa này không chỉ là một món quà ý nghĩa mà còn là nguồn động viên mạnh mẽ, khuyến khích mỗi chúng ta hãy yêu thương kiên định và sống trọn vẹn từng khoảnh khắc của cuộc đời.",
+            "baogom": [
+                {
+                    "Cúc rossi trắng":"10",
+                    "Hoa baby":"1",
+                    "Hồng trắng cồ":"20 (nhuộm xanh)"
+                }
+            ]
+        },
+        {
+            "id":"20",
+            "tensp": "Bó Hoa Tú Cầu",
+            "loaisp": "bó hoa",
+            "giaban": "500.000",
+            "anhsp": "../../images/products/6041_bo-hoa-tu-cau.jpg",
+            "mota":"Chắc hẳn ai cũng bị hút hồn bởi những cánh đồng hoa cẩm tú cầu bạt ngàn, trải dài cuối chân trời. Hoa cẩm tú cầu luôn mang trong mình vẻ đẹp đặc biệt đơn giản mà vẫn toát lên vẻ sang trọng. 1 bó hoa chỉ toàn hoa cẩm tú cầu thì sao nhỉ...??? Sẽ là món quà tuyệt vời dành cho ai có sự yêu thích với loài hoa này",
+            "baogom": [
+                {
+                    "Cẩm tú cầu xanh":"10",
+                    "Đinh lăng":"5"
+                }
+            ]
+        },
+        {
+            "id":"21",
+            "tensp": "Hương nắng mai",
+            "loaisp": "bó hoa",
+            "giaban": "900.000",
+            "anhsp": "../../images/products/15054_huong-nang-mai.jpg",
+            "mota":"Bó hoa \"Nắng Mai\" như một làn gió mới, mang hơi thở của những khởi đầu rực rỡ. Mỗi bông hoa như hứa hẹn một ngày mới tràn đầy cơ hội và niềm vui. Sắc vàng cam tươi sáng như nắng sớm, tượng trưng cho sự lạc quan và hy vọng. \"Nắng Mai\" không chỉ là một món quà đẹp cho mắt mà còn là nguồn cảm hứng để bạn và những người xung quanh đều tin tưởng rằng mỗi ngày đều là một cơ hội để yêu thương, để tận hưởng và để làm cho cuộc sống này trở nên tốt đẹp hơn.",
+            "baogom": [
+                {
+                    "Cẩm chướng chùm vàng":"10",
+                    "Cúc Rossi cam orange":"5",
+                    "Hồng shimmer DL":"15",
+                    "Hồng vàng chùa":"5",
+                    "Lan vũ nữ":"5"
+                }
+            ]
+        },
+        {
+            "id":"22",
+            "tensp": "Niềm vui đong đầy",
+            "loaisp": "giỏ hoa",
+            "giaban": "700.000",
+            "anhsp": "../../images/products/11601_niem-vui-dong-day.jpg",
+            "mota":"Giỏ hoa này kết hợp hoa đồng tiền xoăn, hoa cát tường và hoa hồng vàng Catalina, tất cả đều mang sắc vàng rực rỡ, tượng trưng cho sự lạc quan, may mắn và tình bạn bền chặt. Đây là món quà hoàn hảo để chúc mừng những khởi đầu mới và gửi gắm những lời chúc tốt đẹp, đầy ý nghĩa đến người nhận.",
+            "baogom": [
+                {
+                    "Cát tường xanh":"4",
+                    "Hồng catalina":"10",
+                    "Mõm sói trắng":"10",
+                    "Đồng tiền cánh xoăn kem":"10"
+                }
+            ]
+        },
+        {
+            "id":"23",
+            "tensp": "Love pink",
+            "loaisp": "giỏ hoa",
+            "giaban": "850.000",
+            "anhsp": "../../images/products/15356_love-pink.jpg",
+            "mota":"Giỏ hoa \"Love Pink\" là biểu tượng tuyệt đẹp của tình yêu và sự ngọt ngào. Với sự kết hợp tinh tế giữa hoa hồng Lạc thần, hoa hồng trắng và cúc mẫu đơn hồng, giỏ hoa này mang đến vẻ đẹp dịu dàng và lãng mạn, thể hiện tình cảm chân thành và sự quan tâm sâu sắc. Đây là món quà hoàn hảo để bày tỏ tình yêu, sự quan tâm và lòng biết ơn trong những dịp đặc biệt như sinh nhật, kỷ niệm hay chỉ đơn giản là để nói rằng người ấy luôn đặc biệt trong trái tim bạn.",
+            "baogom": [
+                {
+                    "Cát tường trắng":"2",
+                    "Cúc mẫu đơn hồng nhạt":"2",
+                    "Hồng da":"10",
+                    "Hồng Lạc Thần":"5",
+                    "Mõm sói song hỷ":"10",
+                    "Đồng tiền hồng nhí":"7"
+                }
+            ]
+        },
+        {
+            "id":"24",
+            "tensp": "Cánh cửa tình yêu",
+            "loaisp": "giỏ hoa",
+            "giaban": "700.000",
+            "anhsp": "../../images/products/15328_canh-cua-tinh-yeu.jpg",
+            "mota":"Hãy để giỏ hoa này gửi gắm thông điệp: \"Mỗi bông hoa trong giỏ là một lời thì thầm yêu thương, tượng trưng cho tình cảm chân thành và sự trân trọng của anh dành cho em.\" Đây là món quà tuyệt vời để bày tỏ tình yêu, sự quan tâm và lòng biết ơn trong những dịp đặc biệt như sinh nhật, kỷ niệm hay chỉ đơn giản là để nói rằng người ấy luôn đặc biệt trong trái tim bạn.",
+            "baogom": [
+                {
+                    "Cẩm chướng đơn trắng ":"5",
+                    "Cát tường hồng viền":"3",
+                    "Cúc mẫu đơn hồng nhạt":"2",
+                    "Hồng trắng cồ":"5",
+                    "Mõm sói trắng":"6",
+                    "Pink OHara":"5"
+                }
+            ]
+        },
+        {
+            "id":"25",
+            "tensp": "Lux basket 6",
+            "loaisp": "giỏ hoa",
+            "giaban": "400.000",
+            "anhsp": "../../images/products/15304_lux-basket.jpg",
+            "mota":"Giỏ hoa này mang đến sự tinh tế và sang trọng với những bông hồng vàng Victoria được xếp cánh một cách độc đáo, tạo nên vẻ đẹp kiêu sa và đầy ấn tượng. Sự kết hợp hài hòa giữa sắc vàng ấm áp và tông trắng tinh khôi, cùng với sen đá mang đến một cảm giác mới mẻ và hiện đại. Hãy để giỏ hoa này truyền tải thông điệp: Sự tinh tế và vẻ đẹp hoàn hảo này là biểu tượng cho tình cảm chân thành và lòng trân quý. Đây là món quà lý tưởng cho những dịp đặc biệt như kỷ niệm, sinh nhật hoặc để bày tỏ lòng biết ơn và sự yêu mến sâu sắc.",
+            "baogom": [
+                {
+                    "Hồng trắng cồ":"5",
+                    "Hồng Victo":"5",
+                    "Sen đá nhỏ ngẫu nhiên":"1",
+                    "Sen đá size trung ngẫu nhiên":"1"
+                }
+            ]
+        },
+        {
+            "id":"26",
+            "tensp": "Giỏ sen đá mix",
+            "loaisp": "giỏ hoa",
+            "giaban": "450.000",
+            "anhsp": "../../images/products/15154_gio-sen-da-mix.jpg",
+            "mota":"Giỏ sen đá trồng đất mang đến vẻ đẹp mộc mạc, giản dị nhưng không kém phần tinh tế. Không giống như những sản phẩm sen đá phổ biến trên thị trường, thường cắm vào foam, sen đá được trồng trực tiếp trong đất giúp cây giữ được độ tươi lâu và phát triển bền vững theo thời gian. Được thiết kế trong giỏ đan thủ công thân thiện với môi trường, sản phẩm này là món quà hoàn hảo cho nhiều dịp khác nhau, từ chúc mừng đến chia sẻ niềm vui. Với khả năng chăm sóc dễ dàng, giỏ sen đá là lựa chọn lý tưởng cho những ai yêu thích cây cỏ và muốn mang một chút thiên nhiên vào không gian sống.",
+            "baogom": [
+                {
+                    "Sen đá chuỗi ngọc bi":"1",
+                    "Sen đá lớn ngẫu nhiên":"1",
+                    "Sen đá nhỏ ngẫu nhiên":"1",
+                    "Sen đá size trung ngẫu nhiên":"4",
+                    "Sen đô la trắng":"1"
+                }
+            ]
+        },
+        {
+            "id":"27",
+            "tensp": "Green perfection",
+            "loaisp": "giỏ hoa",
+            "giaban": "400.000",
+            "anhsp": "../../images/products/15026_green-perfection.jpg",
+            "mota":"Giỏ hoa sen đá tượng trưng cho sự bền bỉ và sức sống mạnh mẽ, với ý nghĩa về sự trường tồn và lòng kiên nhẫn. Sen đá, với vẻ đẹp giản dị nhưng cuốn hút, kết hợp cùng những dải ruy băng và lá xanh, tạo nên một thông điệp về sự vững chãi và tinh thần vượt qua mọi thử thách. Đây là món quà ý nghĩa dành tặng những người bạn trân trọng, như lời chúc về sự bền vững và thành công trong cuộc sống.",
+            "baogom": [
+                {
+                    "Cây lan hạt dưa cẩm thạch":"1",
+                    "Cây lan hạt dưa thường":"1",
+                    "Sen đá lớn ngẫu nhiên":"3",
+                    "Sen đá nhỏ ngẫu nhiên":"1"
+                }
+            ]
+        },
+        {
+            "id":"28",
+            "tensp": "Lời trái tim",
+            "loaisp": "giỏ hoa",
+            "giaban": "300.000",
+            "anhsp": "../../images/products/15031_loi-trai-tim.jpg",
+            "mota":"Giỏ hoa với sự kết hợp hài hòa giữa hoa hồng candy nổi bật và cẩm chướng trắng, thể hiện một vẻ đẹp mạnh mẽ, sâu sắc và ấn tượng. Sắc hồng đậm của hoa hồng tượng trưng cho tình yêu nồng nàn, sự say đắm và lòng trung thành. Màu trắng của hoa cẩm chướng lại mang đến sự cân bằng, tượng trưng cho sự tinh khiết và lòng chân thành. Giỏ hoa này không chỉ là một món quà ý nghĩa mà còn là biểu tượng của sự gắn kết, tình yêu bền chặt và tình cảm chân thành",
+            "baogom": [
+                {
+                    "Cẩm chướng đơn trắng":"5",
+                    "Cúc calimero hồng":"5",
+                    "Hoa thạch thảo tím":"1",
+                    "Hồng candy":"4",
+                    "Hồng da":"3"
+                }
+            ]
+        },
+        {
+            "id":"29",
+            "tensp": "Nice dream",
+            "loaisp": "giỏ hoa",
+            "giaban": "550.000",
+            "anhsp": "../../images/products/15303_nice-dream.jpg",
+            "mota":"Giỏ hoa này là biểu tượng của tình yêu và sự quan tâm chân thành, với sự kết hợp hoàn hảo giữa những bông hồng đỏ rực rỡ và hồng pastel dịu dàng. Những bông hoa baby trắng tinh khôi xen kẽ tạo nên sự hài hòa và thanh thoát, giống như những lời yêu thương nhẹ nhàng gửi đến trái tim người nhận. Hãy để giỏ hoa này thay bạn nói lên thông điệp: \"Tình yêu của anh dành cho em là sự hòa quyện giữa đam mê nồng cháy và sự ngọt ngào dịu êm.\" Đây là món quà tuyệt vời để gửi gắm tình cảm trong những dịp đặc biệt như kỷ niệm, sinh nhật, hay đơn giản là một ngày muốn thể hiện sự quan tâm và yêu thương.",
+            "baogom": [
+                {
+                    "Cát tường hồng viền":"3",
+                    "Cúc rossi trắng":"5",
+                    "Hoa baby":"1",
+                    "Hồng da cồ":"5",
+                    "Hồng red naomi":"5"
+                }
+            ]
+        },
+        {
+            "id":"30",
+            "tensp": "Gửi ngàn lời yêu",
+            "loaisp": "giỏ hoa",
+            "giaban": "550.000",
+            "anhsp": "../../images/products/13116_gui-ngan-loi-yeu.jpg",
+            "mota":"Giỏ hoa được thiết kế từ hồng đỏ , cẩm chường đỏ...chứa đựng những thông điệp yêu thương mà người gửi dành cho người nhận.",
+            "baogom": [
+                {
+                    "Cẩm chướng đơn đỏ":"10",
+                    "Cát tường trắng":"3",
+                    "Hoa Sao tím":"1",
+                    "Hồng đỏ Ecuador DL":"8"
+                }
+            ]
+        },
+        {
+            "id":"31",
+            "tensp": "Thanh âm",
+            "loaisp": "giỏ hoa",
+            "giaban": "800.000",
+            "anhsp": "../../images/products/10709_thanh-am.jpg",
+            "mota":"Giỏ hoa \"Thanh âm\" là sự kết hợp chủ đạo của hồng đỏ, cẩm chướng đỏ, lan moakara đỏ và các hoa lá phụ khác. Mẫu cắm đã tôn vinh lên hết được ý nghĩa tượng trưng của hoa hồng đỏ sẵn có trong tình yêu kiêu sa và rực rỡ và không bao giờ phai nhạt.",
+            "baogom": [
+                {
+                    "Cẩm chướng đơn đỏ":"8",
+                    "Chuỗi ngọc đỏ":"10",
+                    "Hoa Sao tím":"1",
+                    "Hồng đỏ sa":"16",
+                    "Lan Moka đỏ":"5"
+                }
+            ]
+        },
+        {
+            "id":"32",
+            "tensp": "Đại cát đại lợi 2",
+            "loaisp": "lẵng hoa",
+            "giaban": "2.700.000",
+            "anhsp": "../../images/products/13153_dai-cat-dai-loi.jpg",
+            "mota":"Kệ Chúc Mừng 05 được thiết kế từ hoa đồng tiền cam kết hợp với tông màu vàng truyền thống của hoa lily. Thiết kế kiểu dáng vươn cao, màu sắc rực rỡ chính là điểm nổi bật của mẫu hoa này. Đây sẽ là món quà thích hợp dành tặng cho bạn bè hay đối tác của bạn.",
+            "baogom": [
+                {
+                    "Cát tường xanh":"15",
+                    "Cúc mai trắng":"20 (có thể thay rossi trắng)",
+                    "Hồ điệp căt cành trắng":"1",
+                    "Hoa baby":"3",
+                    "Hồng vàng chùa":"30",
+                    "Lan bò cạp":"20 (màu vàng)",
+                    "Mõm sói trắng":"20"
+                }
+            ]
+        },
+        {
+            "id":"33",
+            "tensp": "Kệ lan thái tím",
+            "loaisp": "lẵng hoa",
+            "giaban": "600.000",
+            "anhsp": "../../images/products/15460_ke-lan-thai-tim.jpg",
+            "mota":"Trong giây phút tiễn biệt, kệ hoa này được dâng lên với tất cả tình cảm trân trọng và sự kính mến. Mỗi bông hoa mang trên mình sự tôn kính sâu sắc, như một lời nguyện cầu cho hành trình bình an của người đã khuất. Hy vọng rằng sự thanh thản và vẻ đẹp của chúng có thể mang lại chút an ủi trong lúc mất mát này.",
+            "baogom": [
+                {
+                    "Lan Thái Tím":"24"
+                }
+            ]
+        },
+        {
+            "id":"34",
+            "tensp": "Giây phút tiễn biệt",
+            "loaisp": "lẵng hoa",
+            "giaban": "500.000",
+            "anhsp": "../../images/products/15464_giay-phut-tien-biet.jpg",
+            "mota":"Kệ hoa này không chỉ là biểu tượng của nỗi buồn mà còn là lời tri ân đến người đã khuất vì những gì tốt đẹp nhất mà họ đã để lại. Trong từng bông hoa, từng cánh hoa, là tình cảm yêu thương và lòng biết ơn sâu sắc mà chúng tôi muốn gửi gắm. Xin chia buồn cùng gia đình trong lúc này",
+            "baogom": [
+                {
+                    "Lan Thái Tím":"15"
+                }
+            ]
+        },
+        {
+            "id":"35",
+            "tensp": "Khoảng Lặng",
+            "loaisp": "lẵng hoa",
+            "giaban": "2.500.000",
+            "anhsp": "../../images/products/5976_khoang-lang.jpg",
+            "mota":"Người ra đi mãi mãi luôn để lại trong mỗi chúng ta một khoảng lặng đến não lòng. Lặng yên khi suy nghĩ về những kỉ niệm của ta với người. Đừng quá đau buồn vì những mất mát vì \"sinh, lão, bệnh, tử\" là điều không ai có thể tránh khỏi.",
+            "baogom": [     
+                {
+                    "Hồ điệp căt cành trắng":"1",
+                    "Lan thái trắng":"84"
+                }
+            ]
+        },
+        {
+            "id":"36",
+            "tensp": "Rạng danh",
+            "loaisp": "lẵng hoa",
+            "giaban": "2.000.000",
+            "anhsp": "../../images/products/4925_rang-danh.jpg",
+            "mota":"Với sắc vàng và cam tươi sáng kệ hoa gửi đi thông điệp chúc mừng và lạc quan. Đây là món quà hoàn hảo cho những dịp vui mừng như thành công trong công việc hoặc mừng khai trương. Màu sắc tươi vui của hoa tượng trưng cho tình bạn và sự sáng tạo, trong khi những chiếc quạt giấy thêm vào nét trang nhã. Đây là lời chúc hạnh phúc và cảm ơn đầy màu sắc.",
+            "baogom": [     
+                {
+                    "Hồng vàng chùa":"0 (20)",
+                    "Hồng Victo":"0 (30)",
+                    "Lan Moka vàng nến":"0 (20)",
+                    "Đồng tiền kem nhí":"0 (25)",
+                    "Đồng tiền vàng nhí nhụy đen":"0 (15)"
+                }
+            ]
+        },
+        {
+            "id":"37",
+            "tensp": "Biệt Ly",
+            "loaisp": "lẵng hoa",
+            "giaban": "1.900.000",
+            "anhsp": "../../images/products/5135_biet-ly.jpg",
+            "mota":"Sinh ly tử biệt là quy luật của tự nhiên. Vì thế giây phút biệt ly từ giã ra đi của người thân luôn để lại niềm đau khôn nguôi cho người ở lại. Kệ hoa Biệt Ly được florist thiết kế với tone màu tím-trắng thật sang trọng để thay bạn gửi lời chia buồn sâu sắc đến nỗi đau của gia quyến người đã mất",
+            "baogom": [     
+                {
+                    "Cẩm chướng đơn viền tím":"25",
+                    "Cát tường tím viền":"8",
+                    "Cúc trắng":"5",
+                    "Hồng da":"10",
+                    "Hồng tím cà":"10",
+                    "Lan Moka tím":"5",
+                    "Lan thái trắng":"3",
+                    "Đồng tiền trắng":"20)"
+                }
+            ]
+        },
+        {
+            "id":"38",
+            "tensp": "Phát triển bền vững",
+            "loaisp": "lẵng hoa",
+            "giaban": "5.500.000",
+            "anhsp": "../../images/products/14926_phat-trien-ben-vung.jpg",
+            "mota":"Kệ hoa chúc mừng tông màu vàng, với tên gọi tinh tế \"Phát Triển Bền Vững,\" là biểu tượng của sự phồn thịnh và bền vững. Màu vàng tươi sáng thường được liên kết với sự tươi mới, năng lượng tích cực và hy vọng. Những bông hoa trên kệ không chỉ là điểm nhấn thị giác mà còn là biểu tượng cho sự phát triển bền vững, sức sống không ngừng, và hạnh phúc vững vàng. Bằng cách này, kệ hoa không chỉ là một tác phẩm nghệ thuật đẹp mắt mà còn là thông điệp tích cực về tương lai mà chúc mừng mang đến.",
+            "baogom": [     
+                
+            ]
+        },
+        {
+            "id":"39",
+            "tensp": "Congratulations 8",
+            "loaisp": "lẵng hoa",
+            "giaban": "2.500.000",
+            "anhsp": "../../images/products/14420_congratulations.jpg",
+            "mota":"Kệ hoa chúc mừng này là một bản hòa ca của sự hoàn hảo và niềm vui, mỗi bông hoa đều được chọn lọc cẩn thận để tạo nên một tác phẩm nghệ thuật. Sự kết hợp giữa hoa hồng đỏ thắm, biểu tượng của tình yêu và đam mê, cùng với hoa màu trắng tinh khôi, tượng trưng cho sự mới mẻ và khởi đầu thuận lợi, và hoa hồng màu kem mang lại cảm giác ấm áp, chân thành.",
+            "baogom": [     
+                {
+                    "Cúc magnum":"5",
+                    "Cúc rossi smokey":"15",
+                    "Hồ điệp trắng":"2",
+                    "Hồng trứng gà":"25",
+                    "Lan Ren Red":"15",
+                    "Lan Moka tím":"5",
+                    "Lan thái trắng":"3",
+                    "Red Elegance":"25)"
+                }
+            ]
+        },
+        {
+            "id":"40",
+            "tensp": "Dấu ấn",
+            "loaisp": "lẵng hoa",
+            "giaban": "1.500.000",
+            "anhsp": "../../images/products/14378_dau-an.jpg",
+            "mota":"",
+            "baogom": [     
+                {
+                    "Cát tường trắng":"5",
+                    "Cúc mai trắng":"10",
+                    "Cúc mẫu đơn xanh dương NK":"6",
+                    "Hồng trắng cồ":"12 (Hồng trắng nhuộm xanh)",
+                    "Mõm sói trắng":"10",
+                    "Đồng tiền kem nhí":"20"
+                }
+            ]
+        },
+        {
+            "id":"41",
+            "tensp": "Kệ chúc mừng 01",
+            "loaisp": "lẵng hoa",
+            "giaban": "1.300.000",
+            "anhsp": "../../images/products/13149_ke-chuc-mung.jpg",
+            "mota":"Đỏ là màu cơ bản rất được ưa dùng khi bài trí theo phong thủy. Được xem là màu may mắn nhất, màu đỏ rất thích hợp cho hỷ sự, lễ hội. Nó còn tượng trưng cho năng lượng Hỏa và sức mạnh... Kệ hoa chúc mừng được các florist đầu tư một cách nghiêm túc vì chúng tôi luôn hiểu rằng đó là uy tín của khách hàng, của cả một doanh nghiệp. Chúng tôi luôn nhận được sự yêu quý từ khách hàng, đặc biệt là các doanh nghiệp tin yêu và đặt thiết kế hoa chúc mừng phục vụ các dịp khai trương, khánh thành, tổ chức sự kiện và trong các dịp lễ quan trọng khác.",
+            "baogom": [     
+                {
+                    "Hồng đỏ sa":"30",
+                    "Lan Moka đỏ":"15",
+                    "Lily hồng":"1",
+                    "Môn đỏ":"10"
+                }
+            ]
+        },
+        {
+            "id":"42",
+            "tensp": "With deepest sympathy",
+            "loaisp": "lẵng hoa",
+            "giaban": "11.000.000",
+            "anhsp": "../../images/products/12996_with-deepest-sympathy.jpg",
+            "mota":"Sinh ly tử biệt đều là những khoảnh khắc phải đi qua của một đời người. Khi một người rời bỏ thế gian này sẽ để lại vô vàn sự đau buồn và niềm thương tiếc trong lòng những người đang còn ở lại. Đến tiễn biệt người đã khuất, để thể hiện sự tôn kính và an ủi người thân của họ, nhiều người sẽ chọn gửi gắm những lời động viên chia sẻ của bản thân lên những kệ hoa viếng, vòng hoa chia buồn.",
+            "baogom": [     
+                {
+                    "Hồ điệp cắt cành tím":"5",
+                    "Hồ điệp trắng":"30"
+                }
+            ]
+        },
+        {
+            "id":"43",
+            "tensp": "Deepest Condolences",
+            "loaisp": "lẵng hoa",
+            "giaban": "13.000.000",
+            "anhsp": "../../images/products/12995_deepest-condolences.jpg",
+            "mota":"Sinh ly tử biệt đều là những khoảnh khắc phải đi qua của một đời người. Khi một người rời bỏ thế gian này sẽ để lại vô vàn sự đau buồn và niềm thương tiếc trong lòng những người đang còn ở lại. Đến tiễn biệt người đã khuất, để thể hiện sự tôn kính và an ủi người thân của họ, nhiều người sẽ chọn gửi gắm những lời động viên chia sẻ của bản thân lên những kệ hoa viếng, vòng hoa chia buồn.",
+            "baogom": [     
+                {
+                    "Hồ điệp trắng":"40",
+                    "Lá phụ khác":"30"
+                }
+            ]
+        },
+        {
+            "id":"44",
+            "tensp": "Charming Basket",
+            "loaisp": "giỏ hoa",
+            "giaban": "800.000",
+            "anhsp": "../../images/products/12478_charming-basket.jpg",
+            "mota":"Giỏ hoa này là sự phối hợp tinh tế giữa sắc hồng và trắng, mang đến vẻ đẹp dịu dàng và thuần khiết. Màu hồng từ hoa hồng, cẩm chướng và các loài hoa khác tượng trưng cho tình yêu, sự ngọt ngào và lòng biết ơn. Màu trắng từ hoa cát tường thể hiện sự tinh khôi, thanh khiết và lòng chân thành. Sự kết hợp này không chỉ tạo nên một giỏ hoa trang nhã, mà còn truyền tải thông điệp về tình yêu thương, sự trân trọng và sự bình yên trong các mối quan hệ.",
+            "baogom": [     
+                {
+                    "Cẩm chướng đơn hồng dâu":"10",
+                    "Cát tường trắng":"2",
+                    "Cúc calimero hồng":"10",
+                    "Hồng môn song hỷ":"10",
+                    "Hồng song hỷ cồ":"10"
+                }
+            ]
+        },
+        {
+            "id":"45",
+            "tensp": "Purity",
+            "loaisp": "giỏ hoa",
+            "giaban": "1.250.000",
+            "anhsp": "../../images/products/8447_purity.jpg",
+            "mota":"Tông màu trắng luôn là tông màu biểu lộ sự thuần khiết, đơn giản và là gam màu của tình yêu trong sáng. Tuy nhiên, với sự kết hợp cùng cúc rossi vàng nhạt điểm xuyết cùng màu tím của hoa sao đã tạo nên tổng thể hài hoà và điểm nhấn đặc trưng cho giỏ hoa. Mẫu thiết kế được áp dụng cho các dịp kỉ niệm, chúc mừng...",
+            "baogom": [     
+                {
+                    "Cúc mẫu đơn cam nhạt":"2",
+                    "Free Spirit Rose":"10",
+                    "Hoa Cúc Ping Pong Vàng":"10",
+                    "Hồng catalina":"5",
+                    "Lan Moka vàng nến":"10",
+                    "Lan vũ nữ":"4"
+                }
+            ]
+        },
+        {
+            "id":"46",
+            "tensp": "Dreamy",
+            "loaisp": "giỏ hoa",
+            "giaban": "350.000",
+            "anhsp": "../../images/products/14935_dreamy.jpg",
+            "mota":"",
+            "baogom": [     
+                {
+                    "Cát tường tím viền":"3",
+                    "Cúc calimero trắng":"5",
+                    "Hồng Manta":"6"
+                }
+            ]
+        },
+        {
+            "id":"47",
+            "tensp": "Dáng xinh",
+            "loaisp": "giỏ hoa",
+            "giaban": "350.000",
+            "anhsp": "../../images/products/14952_dang-xinh.jpg",
+            "mota":"",
+            "baogom": [     
+                {
+                    "Cát tường hồng viền":"3",
+                    "Cúc calimero trắng":"5",
+                    "Hoa baby":"6",
+                    "Hồng Hoả Diệm":"5"
+                }
+            ]
+        },
+        {
+            "id":"48",
+            "tensp": "Điều tự nhiên",
+            "loaisp": "giỏ hoa",
+            "giaban": "550.000",
+            "anhsp": "../../images/products/14654_dieu-tu-nhien.jpg",
+            "mota":"",
+            "baogom": [     
+                {
+                    "Cẩm chướng đơn hồng dâu":"5",
+                    "Cúc rossi hồng":"3 (có thể thay thế sang cúc mai hồng)",
+                    "Hồng da":"10",
+                    "Mõm sói song hỷ":"10"
+                }
+            ]
+        },
+        {
+            "id":"49",
+            "tensp": "Cheer up",
+            "loaisp": "giỏ hoa",
+            "giaban": "700.000",
+            "anhsp": "../../images/products/13079_cheer-up.jpg",
+            "mota":"",
+            "baogom": [     
+                {
+                    "Cúc calimero vàng nhụy nâu":"5",
+                    "Free Spirit Rose (10)":"7",
+                    "Hoa thiên điểu":"3",
+                    "Hồng Juliet":"5",
+                    "Lan vũ nữ":"3"
+                }
+            ]
+        },
+        {
+            "id":"50",
+            "tensp": "Ngàn ánh dương",
+            "loaisp": "giỏ hoa",
+            "giaban": "500.000",
+            "anhsp": "../../images/products/11607_ngan-anh-duong.png",
+            "mota":"Giỏ hoa vàng rực rỡ từ sự kết hợp của hoa hướng dương, cúc calimero, hoa sao vàng...đem đến cho người nhận một cảm giác tràn đầy năng lượng cho một ngày mới. Hãy tạo một bất ngờ nho nhỏ dành tặng cho người thân yêu của bạn nhé.",
+            "baogom": [     
+                {
+                    "Cẩm chướng đơn vàng":"10",
+                    "Cúc calimero vàng":"5",
+                    "Hoa sao vàng":"3",
+                    "Hướng dương":"5",
+                    "Lá trúc nâu":"3"
+                }
+            ]
+        }
+    ]
+}

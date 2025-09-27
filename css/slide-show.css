@@ -1,0 +1,38 @@
+.slide-show {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    background-color: pink;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    position: relative;
+    padding-left: 7%;
+    padding-right: 7%;
+}
+.slide {
+    width: 100%;
+    display: none;
+}
+.slide:nth-child(1) {
+    display: block;
+}
+.dots-container {
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    bottom: 1.5rem;
+}
+.dot {
+    height: 10px;
+    width: 10px;
+    margin: 0 5px;
+    background-color: black;
+    border-radius: 50%;
+    display: inline-block;
+    transition: background-color 0.3s;
+    cursor: pointer;
+    border: 1px solid black;
+}
+.dot.active {
+    background-color: white;
+}

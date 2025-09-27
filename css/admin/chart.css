@@ -1,0 +1,92 @@
+#statistic {
+    width: 100%;
+    display: flex;
+    font-size: 1.75rem;
+    justify-content: start;
+    text-align: center;
+}
+#statistic>.left {
+    width: 25%;
+}
+#statistic>.right {
+    width: 75%;
+    display: flex;
+    flex-direction: column;
+}
+#statistic> div {
+    border: 1px solid;
+}
+.controls {
+    padding-top: 10%;
+    padding-bottom: 10%;
+} 
+.controls>.btnBillQuantity, .controls>.btnRevenue {
+    font-weight: bold;
+    background-color: palevioletred;
+    padding: 1rem;
+    margin: 1rem;
+    border-radius: 7px;
+    cursor: pointer;
+    margin-bottom: 10%;
+}
+.controls>.btnBillQuantity:hover, .controls>.btnRevenue:hover {
+    background-color: rgb(69, 231, 104);
+}
+.time {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+.time label {
+    font-weight: bold;
+    background-color: palevioletred;
+    padding: 0.5rem;
+    margin: 0.5rem;
+    border-radius: 7px;
+    width: 30%;
+}
+.time input{
+    width: 45%;
+    font-size: 1.25rem;
+    padding: 0.25rem;
+    margin: 0.3rem;
+}
+/* .time label:nth-last-child(2) {
+    width: 55%;
+}
+.time select {
+    width: 35%;
+    font-size: 1.25rem;
+    padding: 0.25rem;
+    text-align: center;
+} */
+
+.annotate {
+    padding-top: 10%;
+    padding-bottom: 10%;
+}
+.annotate>div {
+    display: flex;
+    margin: 1rem;
+    font-size: 1.25rem;
+}
+.annotate span{
+    border: 1px solid;
+    padding: 1rem;
+    margin-right: 1rem;
+}
+.blue span {
+    background-color: steelblue;
+}
+.green span {
+    background-color: greenyellow;
+}
+.red span {
+    background-color: red;
+}
+canvas {
+    width: 95%;
+    height: 90%;
+    margin: auto;
+    padding: 3%;
+}

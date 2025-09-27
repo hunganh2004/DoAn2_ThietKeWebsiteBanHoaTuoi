@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
+
+*{
+    box-sizing: border-box;
+    font-family: 'Quicksand', sans-serif;
+    margin: 0px;
+    padding: 0px;
+}
+body {
+    font-size: 20px;
+}
+@media (max-width: 1024px) {
+    body {
+        font-size: 18px;
+        background-color: blue;
+    }
+}
+@media (max-width: 768px) {
+    body {
+        font-size: 16px;
+        background-color: blueviolet;
+    }
+}
+@media (max-width: 480px) {
+    body {
+        font-size: 14px;
+        background-color: brown;
+    }
+}

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng nhập</title>
+    <!-- <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script> -->
+    <link rel="stylesheet" href="../../css/default.css">
+    <link rel="stylesheet" href="../../css/backToTop.css">
+    <link rel="stylesheet" href="../../css/breadcrum.css">
+    <style>
+        main {
+            background-color: pink;
+        }
+        main>.title {
+            font-weight: bold;
+            text-align: center;
+            background-color: palevioletred;
+            width: 70%;
+            margin: auto;
+            padding: 1.5rem;
+            /* margin-top: 2rem; */
+            font-size: 2rem;
+        }
+        .form-login {
+            padding-top: 2rem;
+            padding-bottom: 2rem;
+            width: 70%;
+            display: flex;
+            margin: auto;
+            /* margin-bottom: 2rem; */
+            background-color: pink;
+
+        }
+        .form-login>img {
+            width: 30%;
+            border-radius: 10px;
+            background-color: rgb(69, 231, 104);
+            margin: 1rem;
+        }
+        .account {
+            width: 100%;
+            margin: 1rem;
+            border: 1px solid black;
+            border-radius: 10px;
+            padding: 1rem;
+            font-weight: bold;
+            font-size: 2rem;
+        }
+        .taikhoan,.matkhau {
+            display: flex;
+            width: 80%;
+            justify-content:space-between;
+            margin-top: 1rem;
+            margin: auto;
+            margin-top: 1rem;
+        }
+        .account input {
+            width: 70%;
+            font-weight: bold;
+            padding-left: 1rem;
+            font-size: 1.5rem;
+        }
+        .account label {
+            margin-right: 1rem;
+        }
+        .status {
+            text-align: center;
+            margin-top: 2rem;
+        }
+        .btnLogin {
+            margin: auto;
+            margin-top: 2rem;
+            width: 30%;
+            background-color: palevioletred;
+            border-radius: 10px;
+            padding: 1rem;
+            text-align: center;
+        }
+        .btnLogin:hover {
+            background-color: rgb(69, 231, 104);
+        }
+    </style>
+</head>
+<body>
+    <div class="header-placeholder"></div>
+    <div class="breadcrums">
+        <ul type="none">
+            <li><a href="./homePage.html">Trang chủ</a></li>
+            <li><a href="./loginPage.html">Đăng nhập</a></li>
+        </ul>
+    </div>
+    <main>
+        <div class="title">QUẢN TRỊ VIÊN - ĐĂNG NHẬP</div>
+        <div class="form-login">
+            <img src="../../images/user/—Pngtree—user avatar boy_4693645.png" alt="">
+            <div class="account">
+                <div class="taikhoan">
+                    <label for="username">Tài khoản</label>
+                    <input type="text" id="username">
+                </div>
+                <div class="matkhau">
+                    <label for="password">Mật khẩu</label>
+                    <input type="text" id="password">
+                </div>
+                <div class="status"><p>________________________</p></div>
+                <div class="btnLogin"><p>ĐĂNG NHẬP</p></div>
+            </div>
+        </div>
+    </main>
+    <div class="footer-placeholder"></div>
+    <button class="backToTop" title="Lên đầu trang">▲</button>
+    <script src="../../js/common.js"></script>
+    <script src="../../js/catalogs.js"></script>
+    <script src="../../js/loadHTML.js"></script>
+    <script>
+        document.querySelector('.btnLogin').addEventListener(('click'), () => {
+            if (checkNull() && checkValue(document.getElementById('username').value, 
+            document.getElementById('password').value)) {
+                setTimeout(() => {
+                    window.location.href = '../administrator/admin.html'
+                }, 1000)
+            }
+        })
+        function checkValue(s1, s2) {
+            let status = document.querySelector('.status>p')
+            if (s1.trim() == 'admin' && s2.trim() == '1') {
+                status.style.color = 'green'
+                status.innerHTML = 'ĐĂNG NHẬP THÀNH CÔNG !'
+                return true
+            }
+            status.style.color = 'red'
+            status.innerHTML = 'ĐĂNG NHẬP THẤT BẠI !'
+            return false
+        }
+        function checkNull() {
+            if (document.getElementById('username').value.trim() == '') {
+                alert('HÃY NHẬP ĐẦY ĐỦ THÔNG TIN !')
+                return false
+            }
+            if (document.getElementById('password').value.trim() == '') {
+                alert('HÃY NHẬP ĐẦY ĐỦ THÔNG TIN !')
+                return false
+            }
+            return true
+        }
+    </script>
+</body>
+</html>

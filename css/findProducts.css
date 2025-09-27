@@ -1,0 +1,36 @@
+.findProducts{
+    background-color: green;
+    font-size: 40px;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    color: white;
+}
+.findProducts form {
+    display: flex;
+    flex-direction: column;
+}
+.findProducts fieldset {
+    display: flex;
+    flex-direction: column;
+    border-radius: 7px;
+    margin: 1rem;
+}
+.findProducts legend {
+    text-align: center;
+}
+.findProducts button {
+    width: 40%;
+    margin: auto;
+    margin-top: 0.5rem;
+    border-radius: 7px;
+    border: 1px solid;
+    padding: 0.5rem;
+}
+.findProducts label, .findProducts select {
+    margin-top: 0.3rem;
+    text-align: center;
+}
+.findProducts select {
+    border-radius: 7px;
+    padding: 0.5rem;
+}

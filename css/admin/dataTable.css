@@ -1,0 +1,95 @@
+.top {
+    display: flex;
+}
+.btnAdd, .btnDelList {
+    font-weight: bold;
+    background-color: palevioletred;
+    padding: 1rem;
+    margin: 1rem;
+    border-radius: 7px;
+    cursor: pointer;
+}
+.btnAdd {
+    display: none;
+}
+.btnAdd:hover, .btnDelList:hover {
+    background-color: rgb(69, 231, 104);
+}
+.findItem {
+    margin: auto;
+}
+.findItem input , .findItem select{
+    font-size: 1.5rem;
+}
+.findItem input {
+    padding: 0.5rem;
+    padding-left: 1rem;
+    border-radius: 7px;
+}
+.findItem select {
+    font-weight: bold;
+    background-color: palevioletred;
+    padding: 0.5rem;
+    border-radius: 7px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 20px;
+    font-size: 1rem;
+    text-align: left;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    margin: 1rem;
+}
+
+table th, table td {
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+table th {
+    background-color: palevioletred;
+    color: white;
+    text-align: center;
+}
+table tr:hover {
+    background-color: #f1f1f1;
+}
+table img {
+    width: auto; /* Giữ tỷ lệ gốc */
+    max-width: 80px; /* Giới hạn chiều rộng tối đa */
+    max-height: 80px; /* Giới hạn chiều cao tối đa */
+    object-fit: cover; /* Cắt gọn hình ảnh nếu cần */
+    border-radius: 5px; /* Bo góc cho hình ảnh mềm mại */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Thêm hiệu ứng đổ bóng nhẹ */
+}
+table img:hover {
+    transform: scale(1.1); /* Phóng to hình ảnh một chút */
+    transition: transform 0.3s ease; /* Chuyển đổi mượt mà */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Đổ bóng đậm hơn */
+}
+.update, .del {
+    font-size: 2rem;
+    text-align: center;
+    cursor: pointer;
+}
+.update:hover, .del:hover {
+    background-color: rgb(69, 231, 104);
+}
+.pagination {
+    display: flex;
+    justify-content: center
+}
+.next, .prev , .pageNumber{
+    background-color: palevioletred;
+    padding: 1.5rem;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+.next:hover, .prev:hover {
+    background-color: rgb(69, 231, 104);
+}
+/* #idsp, #idhd {
+    
+
+} */
